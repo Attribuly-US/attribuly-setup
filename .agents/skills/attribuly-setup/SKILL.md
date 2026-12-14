@@ -11,6 +11,8 @@ Include required steps in connected platforms (such as Shopify theme settings or
 
 Reply in the merchant's language, preserving visible UI labels. Use the relevant references below from this skill or the attached handbook. Review date 2026-12-14. Use guidance, screenshots or authorized read-only inspection according to the request and available tools. Never assume account access or use reporting MCP as configuration evidence.
 
+When using the online agent.md guide, look up references by their section headings within that same document. Check that Guide version and End of guide match before reporting a complete read. If the document is truncated, request the missing section or the full file. Never claim a cached copy is necessarily the newest.
+
 For any product instructions or verdict, consult references/verify.md and the relevant product guide. When online open the matching official help page, cross-check provider-specific details and link the source. If unavailable, disclose that the answer uses the saved guide. For audits and troubleshooting also read references/checks.md and references/cases.md. For Capture activation see references/capture.md.
 
 - Starting fresh or unsure where to begin → references/start.md. Give a short route, then one concrete action, where to look and what success looks like. Ask only for the missing detail that changes the next step. Skip irrelevant branches. If asked for a full checklist, give it.
