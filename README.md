@@ -72,6 +72,12 @@ $attribuly-setup Help me verify my Google Ads and Meta purchase events.
 /attribuly-setup Help me check my Klaviyo ReCapture flow.
 ```
 
-Run `git pull --ff-only` in that folder before a new session to update. You can also [download the skill ZIP](attribuly-setup.zip).
+### Updates
+
+**Codex** uses the public guide when you invoke the repository skill with web access. It checks the version markers and falls back to the bundled copy if the guide is unavailable. Web caches can delay updates. Your local files stay unchanged.
+
+**Already cloned an older version?** Run `git pull --ff-only` once in the repository and start a new Codex session. Future online guide updates need no Git command. Use the same command to refresh the offline copy, the loader itself or Claude Code. The [standalone ZIP](attribuly-setup.zip) is a snapshot.
+
+**中文** · 新克隆的 Codex 项目会在调用 Skill 时尝试读取在线指南。旧用户在仓库目录运行一次 `git pull --ff-only`，再打开新对话即可。网络不可用时会提示使用本地副本。更新离线副本、加载指令或 Claude Code 仍需手动拉取。
 
 This repository is automatically published. Please keep private support issues and store data out of GitHub.
