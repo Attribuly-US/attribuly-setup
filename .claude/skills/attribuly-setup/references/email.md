@@ -6,7 +6,7 @@ Inspect a test link's UTM tags. Klaviyo → Settings → Other → UTM tracking,
 
 ## Sending storefront events
 
-Check the published theme's Attribuly App Embed (start guide). Review which existing automations might react before enabling sync. Use only an authorized, identified test profile and a matching action, such as adding an item to cart. Prevent live sends to real shoppers during testing. If isolation isn't possible, use an existing eligible event or pause. Verify each stage separately.
+Verify storefront tracking for the chosen platform (on Shopify check the published theme's Attribuly App Embed). Review which existing automations might react before enabling sync. Use only an authorized, identified test profile and a matching action, such as adding an item to cart. Prevent live sends to real shoppers during testing. If isolation isn't possible, use an existing eligible event or pause. Verify each stage separately.
 
 ### Klaviyo
 

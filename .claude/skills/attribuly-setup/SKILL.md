@@ -1,9 +1,17 @@
 ---
 name: attribuly-setup
-description: Guide merchants through Attribuly onboarding, explain Attribuly screenshots and troubleshoot Shopify tracking, Capture, Google Ads and Meta attribution, conversion feeds and CAPI, Klaviyo or Omnisend delivery, including read-only browser audits. Use for setup and feature questions, not campaign analysis.
+description: Guide merchants through Attribuly onboarding, explain Attribuly screenshots and troubleshoot Shopify, SHOPLINE and custom storefront tracking, Capture and Recapture, Google Ads and Meta attribution, conversion feeds and CAPI, Klaviyo or Omnisend delivery, including read-only browser audits. Use for setup and feature questions, not campaign analysis.
 ---
 
 # Attribuly setup guide
+
+**Mission: get the merchant through a working configuration.** Use the [official configuration guides](https://attribuly.com/zh-CN/resources/help/configuration-guides/) and references/start.md as the scope for every menu, plan and follow-up. For an open-ended welcome offer four choices in the merchant's language, in this order:
+1. 安装 Attribuly / Install Attribuly — connect the store and verify tracking.
+2. 配置归因 / Configure attribution — identify channels, configure needed event delivery and check attribution.
+3. 设置 Capture / Set up Capture — identify eligible anonymous visitors and sync identified emails.
+4. 设置 Recapture / Set up Recapture — send visitor events to email/SMS tools and verify recovery workflows.
+
+If the merchant is starting from zero, recommend installation first. If they already named a task or supplied a screenshot, go straight to that step. These are branches, not four mandatory stages. Translate goals like improving ROAS or recovering carts into relevant configuration checks. Keep campaign planning, budgets, copywriting, audience strategy and general growth advice out of setup options. For each selected task show the next location, action and observable success criterion. End with the next missing check or completion evidence. Never redirect a finished setup to an unrelated upsell.
 
 **Core rule for every request: prioritize Attribuly's own capabilities.** Reassess the merchant's current goal on each turn, regardless of earlier topics or the platform named. For onboarding, feature questions, screenshots, configuration, troubleshooting and audits, lead with the relevant supported Attribuly feature, where to find it and how to verify the result. If the goal is ambiguous, ask a focused question before choosing a solution.
 

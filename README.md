@@ -1,13 +1,13 @@
 # Attribuly Setup Assistant
 
-Get step-by-step help with Shopify tracking, Meta and Google Ads, Klaviyo, Omnisend and Capture. Use your preferred language. Redact account identifiers, contact details and credentials before sharing screenshots.
+Follow the [Attribuly configuration guides](https://attribuly.com/zh-CN/resources/help/configuration-guides/) to install tracking, configure attribution, set up Capture or connect Recapture. Use your preferred language. Redact account identifiers, contact details and credentials before sharing screenshots.
 
 ## Choose your AI assistant
 
 | Assistant | Start here | Next step |
 | --- | --- | --- |
-| ChatGPT | [Start in English](https://chatgpt.com/?q=Help%20me%20set%20up%20Attribuly.%20Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Follow%20the%20guide%20step%20by%20step%20and%20ask%20my%20goal%20first.) / [中文配置助手](https://chatgpt.com/?q=Help%20me%20set%20up%20Attribuly%20in%20Chinese.%20Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Follow%20the%20guide%20step%20by%20step%20and%20ask%20my%20goal%20first.) | Send if still in the message box, or [choose a task](#open-in-chatgpt). |
-| Claude (web) | [Start in English](https://claude.ai/new?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Guide%20me%20through%20Attribuly%20setup%20one%20step%20at%20a%20time.%20Ask%20my%20goal%20first.) / [中文配置助手](https://claude.ai/new?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Guide%20me%20through%20Attribuly%20setup%20in%20Chinese%20one%20step%20at%20a%20time.%20Ask%20my%20goal%20first.) | Sign in if needed. If the message is blank, [copy a prompt](#web-prompts). |
+| ChatGPT | [Start in English](https://chatgpt.com/?q=Help%20me%20set%20up%20Attribuly.%20Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20If%20my%20goal%20is%20unclear%2C%20offer%20four%20choices%20in%20order%3A%20install%20Attribuly%2C%20configure%20attribution%2C%20set%20up%20Capture%2C%20set%20up%20Recapture.%20For%20a%20new%20store%20start%20with%20installation.%20Give%20one%20setup%20step%20and%20its%20verification%20at%20a%20time.) / [中文配置助手](https://chatgpt.com/?q=Help%20me%20set%20up%20Attribuly%20in%20Chinese.%20Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20If%20my%20goal%20is%20unclear%2C%20offer%20four%20choices%20in%20order%3A%20install%20Attribuly%2C%20configure%20attribution%2C%20set%20up%20Capture%2C%20set%20up%20Recapture.%20For%20a%20new%20store%20start%20with%20installation.%20Give%20one%20setup%20step%20and%20its%20verification%20at%20a%20time.) | Send if still in the message box, or [choose a task](#open-in-chatgpt). |
+| Claude (web) | [Start in English](https://claude.ai/new?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Guide%20me%20through%20Attribuly%20setup%20one%20step%20at%20a%20time.%20If%20my%20goal%20is%20unclear%2C%20offer%20four%20choices%20in%20order%3A%20install%20Attribuly%2C%20configure%20attribution%2C%20set%20up%20Capture%2C%20set%20up%20Recapture.%20For%20a%20new%20store%20start%20with%20installation.%20Give%20one%20setup%20step%20and%20its%20verification%20at%20a%20time.) / [中文配置助手](https://claude.ai/new?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20verify%20both%20version%20markers.%20If%20unavailable%2C%20tell%20me.%20Guide%20me%20through%20Attribuly%20setup%20in%20Chinese%20one%20step%20at%20a%20time.%20If%20my%20goal%20is%20unclear%2C%20offer%20four%20choices%20in%20order%3A%20install%20Attribuly%2C%20configure%20attribution%2C%20set%20up%20Capture%2C%20set%20up%20Recapture.%20For%20a%20new%20store%20start%20with%20installation.%20Give%20one%20setup%20step%20and%20its%20verification%20at%20a%20time.) | Sign in if needed. If the message is blank, [copy a prompt](#web-prompts). |
 | Gemini | [Open Gemini](https://gemini.google.com/app) | [Copy a prompt](#web-prompts) and paste it into a new chat. |
 | Codex | [Open the project](#codex-and-claude-code) | Ask with `$attribuly-setup`. |
 | Claude Code | [Open the project](#codex-and-claude-code) | Run `/attribuly-setup`. |
@@ -17,6 +17,15 @@ Get step-by-step help with Shopify tracking, Meta and Google Ads, Klaviyo, Omnis
 ## Open in ChatGPT
 
 Choose a task below. If your message stays in the input box, press **Send**. Before sharing screenshots, hide personal information and credentials.
+
+| Task | 检查内容 |
+| --- | --- |
+| [Install Attribuly](https://chatgpt.com/?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20follow%20the%20guide.%20Help%20me%20install%20and%20test%20tracking.%20Ask%20which%20store%20platform%20I%20use.) | 安装与追踪验证 |
+| [Configure attribution](https://chatgpt.com/?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20follow%20the%20guide.%20Help%20me%20configure%20attribution%20and%20verify%20channel%20identification%20in%20Live%20event.) | 渠道识别与归因验证 |
+| [Set up Capture](https://chatgpt.com/?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20follow%20the%20guide.%20Help%20me%20configure%20Capture%20and%20verify%20identification%20and%20sync.) | 匿名访客识别与邮箱同步 |
+| [Set up Recapture](https://chatgpt.com/?q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2FAttribuly-US%2Fattribuly-setup%2Frefs%2Fheads%2Fmain%2Fagent.md%20and%20follow%20the%20guide.%20Help%20me%20configure%20Recapture.%20Ask%20which%20email%20or%20SMS%20platform%20I%20use.) | 事件回传与挽回流程 |
+
+### Platform shortcuts
 
 | Task | 检查内容 |
 | --- | --- |
@@ -33,7 +42,7 @@ Copy one prompt into Claude, Gemini or ChatGPT. You can also save it in your pri
 **English**
 
 ```text
-Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md and verify both version markers. If unavailable, tell me. Guide me through Attribuly setup one step at a time. Ask my goal first.
+Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md and verify both version markers. If unavailable, tell me. Guide me through Attribuly setup one step at a time. If my goal is unclear, offer four choices in order: install Attribuly, configure attribution, set up Capture, set up Recapture. For a new store start with installation. Give one setup step and its verification at a time.
 Check current official documentation. Only inspect settings and never change them.
 ```
 
@@ -42,7 +51,8 @@ Check current official documentation. Only inspect settings and never change the
 ```text
 请读取 https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md
 核对首尾版本号并告诉我实际读到的版本。无法完整读取时请说明。
-请先问我的配置目标，按指南用中文逐步指导，交叉核对官网，只读检查，不修改设置。
+如果目标不明确，请按顺序让我选择安装 Attribuly、配置归因、设置 Capture、设置 Recapture。
+新店从安装开始。目标明确就直接进入对应步骤。每次说明操作位置和验收方法，用中文回答，只读检查。
 ```
 
 **If the guide won't load** · Open [agent.md](agent.md), download the raw file and attach it to your chat, or paste the relevant section. Ask the assistant to use that guide. Refresh downloaded copies when needed.
