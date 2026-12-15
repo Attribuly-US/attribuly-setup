@@ -8,7 +8,7 @@ Select rows by requested outcome. Each row is independent. For end-to-end checks
 | S3 | Embed when needed | Published theme, persisted Attribuly toggle on | Reopen published theme |
 | S4 | SHOPLINE setup | App installed and custom pixel connected | Check Customer events and verify S2 |
 | S5 | Custom storefront | Correct store settings and installation test passed | Verify event coverage via S2 |
-| A4 | Attribution trial | Post-setup visit matches channel in Live event, eligible conversion reviewed in All | Separate missing traffic from missing orders |
+| A4 | Attribution trial | Channel identification parameters checked first, then matching post-setup visit in Live event and eligible conversion in All | Separate missing traffic from missing orders |
 | A5 | Post-purchase survey | Correct channel mapping, Thank you display and matching response | Check checkout placement |
 | C4 | Capture sync | Intended destination enabled and corresponding contact tagged Attribuly Capture | Match store and sync time |
 | R1 | Other Recapture providers | Intended destination and event match recipient activity, draft workflow and exclusions reviewed | Check provider prerequisites and trigger |
