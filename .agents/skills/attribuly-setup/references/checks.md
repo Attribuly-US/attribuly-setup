@@ -28,7 +28,7 @@ Select rows by requested outcome. Each row is independent. For end-to-end checks
 | K3 | Klaviyo receipt | Matching SS activity for test action and time | Inspect metric activity, not just name |
 | K4 | ReCapture trigger | Draft trigger matches SS action | Compare native vs SS metric |
 | K5 | Duplicate protection | Correct native condition after delay and preview paths for both cases | Inspect both branches |
-| K6 | Klaviyo ReCapture clone timing | Matched triggers and first Time Delays show SS = native + 30 minutes (60 → 90). Required for clone review and launch even if K5 passed | Missing value → unknown. Mismatch → flag and give target for SS only |
+| K6 | Klaviyo ReCapture clone timing | Matched triggers and first Time Delays show SS = native + 20 to 60 minutes (60 → 80–120). Required for clone review and launch even if K5 passed | Missing value → unknown. Below +20 → flag and give target range for SS only. Above +60 → note the later send, not a duplicate risk |
 | O1 | Omnisend source | Intended brand connected | Compare brand aliases |
 | O2 | Omnisend routing | Matching saved event and brand, Active and Completed | Review checklist |
 | O3 | Omnisend receipt | Matching SS activity for test contact and time | Check destination report |
