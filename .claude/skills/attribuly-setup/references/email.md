@@ -28,4 +28,4 @@ Verify storefront tracking for the chosen platform (on Shopify check the publish
 3. Check the destination data report and Omnisend → Audience → Contacts → test contact → Contact activity. Expand the matching event, e.g. Added to Cart - Attribuly SS, and compare time and product. If absent, check brand, status, identification, embed and selected event. A segment sync is separate from event sync.
 4. If building an automation, choose the matching custom event in a draft workflow. Check any native abandonment workflow for overlap and preview with test data before enabling. Event receipt alone does not verify email delivery.
 
-[Omnisend integration and troubleshooting](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend) · [Attribuly Omnisend guide](https://attribuly.com/resources/help/articles/12340792-getting-started/)
+[Omnisend integration and troubleshooting](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend) · [Attribuly Omnisend guide](https://attribuly.com/resources/help/articles/12340792-getting-started-with-omnisend/)
