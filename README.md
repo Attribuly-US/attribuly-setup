@@ -23,7 +23,7 @@ Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/m
 请读取 https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md 并核对首尾版本号，读不完整请告诉我。之后你就是我的 Attribuly 客户成功助手，先问我遇到了什么问题。回答时先给结论，再告诉我去哪里看、看到什么说明什么。如果是配置问题，直接带我检查。不确定就说不确定。请用中文回答。
 ```
 
-If the guide won't load, download [success.md](success.md) and attach it to your chat. 指南打不开时，可下载 [success.md](success.md) 上传到对话。
+If the guide won't load, download [success.md](success.md) and [success-setup.md](success-setup.md) and attach both to your chat. 指南打不开时，可下载 [success.md](success.md) 和 [success-setup.md](success-setup.md)，一起上传到对话。
 
 ## Setup: choose your AI assistant
 
