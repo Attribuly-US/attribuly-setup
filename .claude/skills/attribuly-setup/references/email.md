@@ -2,7 +2,33 @@
 
 ## Only measuring email clicks
 
-Inspect a test link's UTM tags. Klaviyo → Settings → Other → UTM tracking, use the linked guide's current template. For Omnisend use utm_source=omnisend. Preserve other parameters. Check a permitted test click survives redirects and the visit appears under the intended email source in Attribuly. A click doesn't prove purchase attribution. Skip outbound events for this goal.
+Inspect a test link's UTM tags. For Klaviyo follow the UTM section below. For Omnisend use utm_source=omnisend. Preserve other parameters. Check a permitted test click survives redirects and the visit appears under the intended email source in Attribuly. A click doesn't prove purchase attribution. Skip outbound events for this goal.
+
+## Klaviyo UTM settings
+
+One account-level setup serves ordinary campaigns, native flows, ReCapture clones and Capture emails. There is no separate UTM setup for Capture or ReCapture.
+
+**Do this first in every Klaviyo setup**, whether the goal is email attribution, ReCapture or Capture: straight after connecting Klaviyo, before events and flows. Missing UTM does not stop events or emails, so when a customer reports a different fault, fix that fault first and check UTM afterwards.
+
+1. Klaviyo → Settings → Other → UTM tracking. Turn on **Automatically add UTM parameters to links**.
+2. Set the rows:
+
+| Parameter | Campaign value | Flow value | |
+| --- | --- | --- | --- |
+| utm_source | Klaviyo | Klaviyo | Required |
+| dm_pid (Add UTM parameter, type the name) | Klaviyo profile id | Klaviyo profile id | Required |
+| utm_campaign | Campaign name | Flow name | Recommended. Tick the row |
+| utm_medium | Message type | Message type | As in the official screenshot. The text gives no rule |
+
+3. Every **live flow**: each email and SMS needs **Enable UTM Tracking** ticked. Check cloned flows too.
+4. Every **campaign**: tick **Include tracking parameters**.
+5. If a message uses **Customize tracking parameters**, it must keep both utm_source=klaviyo and dm_pid = Klaviyo profile id.
+
+Confirm: send a **new** email to a test profile, click a link, and check the final address has utm_source=klaviyo and dm_pid. Then find the visit in Attribuly under Email. Emails sent before this setup cannot be tracked afterwards. dm_pid identifies a person: hide its value in screenshots.
+
+Telling results apart: every Klaviyo email shares the source klaviyo, so the flow name in utm_campaign is what separates them. Suggest clear names, e.g. "Abandoned cart - Attribuly SS" and "Capture welcome". This naming is our suggestion, not an official rule.
+
+[Klaviyo configuration guide with screenshots](https://attribuly.com/resources/help/configuration-guides/recapture-klaviyo/)
 
 ## Sending storefront events
 
@@ -11,13 +37,16 @@ Verify storefront tracking for the chosen platform (on Shopify check the publish
 ### Klaviyo
 
 1. Sources → Klaviyo → Connect. Review permissions and approve in the correct Klaviyo account. Confirm it appears connected.
-2. Connections → Destination → Add destination → Klaviyo. Select the needed server-side events → Next → choose the linked account. Saving can start event delivery. Verify the saved destination and selected events.
-3. After an eligible action, check Klaviyo → Analytics → Metrics for the corresponding metric ending in “Attribuly SS”, e.g. Added to Cart - Attribuly SS. Match its activity to the test time. Metrics may first appear after an event. If missing, check account, selected event, embed and test identity before editing flows.
-4. For ReCapture, review the existing abandonment flow. If absent, design the base flow first. Clone into draft, change the trigger to the matching SS metric and compare timing before checking the split.
+2. **UTM first (U2).** Complete the Klaviyo UTM settings above before events, flows or Capture emails. Emails sent earlier cannot be tracked afterwards. If the customer says it is done, confirm the switch, utm_source and dm_pid once, then move on.
+3. Connections → Destination → Add destination → Klaviyo. Select the needed server-side events → Next → choose the linked account. Saving can start event delivery. Verify the saved destination and selected events.
+4. After an eligible action, check Klaviyo → Analytics → Metrics for the corresponding metric ending in “Attribuly SS”, e.g. Added to Cart - Attribuly SS. Match its activity to the test time. Metrics may first appear after an event. If missing, check account, selected event, embed and test identity before editing flows.
+5. For ReCapture, review the existing abandonment flow. If absent, design the base flow first. Clone into draft, change the trigger to the matching SS metric and compare timing before checking the split.
 
-5. **K6 — first Time Delay.** Use the Attribuly customer success team's setup standard for paired Klaviyo flows. Leave the native flow unchanged. Record the native delay, current SS delay and expected SS delay in minutes. The first Time Delay immediately below the cloned trigger must be the corresponding native delay plus 20 to 60 minutes. Any value in that range passes, so do not ask the customer to change it. For a native 1 hour, a clone at 1 hour fails even if both split previews passed. Set the draft clone's first delay to between 1 hour 20 minutes and 2 hours total. If it is already in that range, do not add more. Less than 20 minutes extra must be fixed before launch. More than 60 extra is outside the standard but is not a duplicate risk, the email just goes out later. Do not change later waits. If either duration or trigger pairing is unclear, request a redacted crop of the missing trigger and first delay, or ask for their labels and values. Do not assume a default for a missing delay or convert a scheduled send into a fixed interval. Keep timing unresolved until clarified. Attribute the rule to this team's checklist, not a Klaviyo platform requirement.
+6. **K6 — first Time Delay.** Use the Attribuly customer success team's setup standard for paired Klaviyo flows. Leave the native flow unchanged. Record the native delay, current SS delay and expected SS delay in minutes. The first Time Delay immediately below the cloned trigger must be the corresponding native delay plus 20 to 60 minutes. Any value in that range passes, so do not ask the customer to change it. For a native 1 hour, a clone at 1 hour fails even if both split previews passed. Set the draft clone's first delay to between 1 hour 20 minutes and 2 hours total. If it is already in that range, do not add more. Less than 20 minutes extra must be fixed before launch. More than 60 extra is outside the standard but is not a duplicate risk, the email just goes out later. Do not change later waits. If either duration or trigger pairing is unclear, request a redacted crop of the missing trigger and first delay, or ask for their labels and values. Do not assume a default for a missing delay or convert a scheduled send into a fixed interval. Keep timing unresolved until clarified. Attribute the rule to this team's checklist, not a Klaviyo platform requirement.
 
-6. **K5 — duplicate protection.** Timing alone cannot guarantee deduplication. After that delay add a Conditional Split checking the matching native event at least once since starting this flow. Yes → end without sending. No → continue subject to normal filters. Preview both SS-only and overlapping native/SS cases, including event order. If either would double-send, keep the copy in draft. Confirm purchase exclusions and consent before considering launch.
+7. **K5 — duplicate protection.** Timing alone cannot guarantee deduplication. After that delay add a Conditional Split checking the matching native event at least once since starting this flow. Yes → end without sending. No → continue subject to normal filters. Preview both SS-only and overlapping native/SS cases, including event order. If either would double-send, keep the copy in draft. Confirm purchase exclusions and consent before considering launch.
+
+8. **U2 again — the clone.** Open the **cloned** flow and tick **Enable UTM Tracking** in every email and SMS. Without it the emails can still send, but their visits and orders may not be credited to Email or to this flow. Give the clone its own name so utm_campaign separates it from the native flow. Confirm with a link from a new test email.
 
 [Attribuly Klaviyo setup and deduplication](https://attribuly.com/resources/help/articles/10001282-getting-started-with-klaviyo/)
 

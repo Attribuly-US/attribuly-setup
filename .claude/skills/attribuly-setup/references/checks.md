@@ -23,6 +23,7 @@ Select rows by requested outcome. Each row is independent. For end-to-end checks
 | A2 | Cost reporting per network | Spend corresponds to known active date and account | Align dates and currency |
 | A3 | ROAS only | Corresponding spend and attributed purchase under selected model and period | Check attribution settings and order eligibility |
 | U1 | Email attribution | Tagged visit mapped to intended email source | Inspect sanitized link parameters |
+| U2 | Klaviyo UTM, including ReCapture clones and Capture flows | Auto-add switch on, utm_source=klaviyo and dm_pid set for both Campaign and Flow, Enable UTM Tracking ticked in every message of the live and cloned flows, new test link carries both | Missing in one message → fix that message. Not seen → unknown |
 | K1 | Klaviyo source | Intended account connected | Check Sources |
 | K2 | Klaviyo routing | Saved destination matches account and event | Check event selection |
 | K3 | Klaviyo receipt | Matching SS activity for test action and time | Inspect metric activity, not just name |

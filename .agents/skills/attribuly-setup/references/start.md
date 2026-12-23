@@ -21,7 +21,7 @@ Use the [Capture configuration guide](https://attribuly.com/zh-CN/resources/help
 
 ## 4. 设置 Recapture · Send events to recovery workflows
 Ask which email or SMS tool receives events if unknown. Check tracking, connection, destination events, recipient-side receipt and automation filters in sequence. Use the platform's own integration prerequisites. Keep drafts until duplicate prevention and exclusions are tested.
-- [Klaviyo](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-klaviyo/) and [Omnisend](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-omnisend/): follow email.md. Apply the K6 timing rule to paired Klaviyo flows only.
+- [Klaviyo](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-klaviyo/) and [Omnisend](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-omnisend/): follow email.md. For Klaviyo, set UTM (U2) right after connecting. Apply the K6 timing rule to paired Klaviyo flows only.
 - [Cartsee](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-cartsee/): obtain credentials from Cartsee privately, connect Sources, check tracking parameters, set the destination and verify a copied workflow's trigger.
 - [曼巴 / Mamba](https://attribuly.com/zh-CN/resources/help/configuration-guides/recapture-mamba/): request integration from Mamba, check the connection and parameters, configure webhook delivery and verify activity in the copied automation.
 - [ActiveCampaign](https://attribuly.com/zh-CN/resources/help/product-guides/recapture-activecampaign/): first enable Event Tracking, then connect via Attribuly Destinations and select events. Confirm receipt on an existing test contact. Event delivery alone does not create contacts.
