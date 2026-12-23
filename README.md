@@ -69,21 +69,21 @@ For Attribuly and your store admin, install the browser extension. The assistant
 
 | You use · 你在用 | Connect Klaviyo · 连接 Klaviyo |
 | --- | --- |
-| ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). It may only read data. To copy flows see the [guide](operate.md) · 可能只能查看数据，要复制 flow 请看[说明](operate.md) |
+| ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). Then start a new chat and paste the prompt below · 连好后新开对话，粘贴下面的提示词 |
 | Claude | [Open Connectors · 打开连接器设置](https://claude.ai/settings/connectors) → Browse Connectors → Klaviyo |
 | Codex, Claude Code | Best for copying flows. The prompt installs the connection and opens the sign-in page for you · 最适合复制 flow。用下面的提示词，会自动安装并打开授权页 |
 
 
 ```text
-Read this guide first. If you cannot read it, stop and tell me:
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md
+Read this guide first. If you cannot read it to the end, stop and tell me:
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
 
 Then set up Klaviyo for me by its rules.
 ```
 
 ```text
-请先读取这份指南，读不到就停下来告诉我：
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md
+请先读取这份指南，读不到或读不完整就停下来告诉我：
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
 
 然后按里面的规则帮我完成 Klaviyo 配置。
 ```
@@ -163,7 +163,8 @@ Codex reads the latest online guide when it has web access. For Claude Code or o
 | [success.md](success.md) | Main guide: questions, metrics, troubleshooting · 主指南：答疑、指标、排查 |
 | [success-setup.md](success-setup.md) | Setup steps used by the main guide · 主指南用到的配置步骤 |
 | [agent.md](agent.md) | Setup-only guide used by the task links above · 只含配置的指南，供上面的任务链接使用 |
-| [operate.md](operate.md) | How to let the AI use your browser or copy Klaviyo flows, and its rules · 怎么让 AI 操作浏览器、复制 Klaviyo flow，以及操作规则 |
+| [klaviyo.md](klaviyo.md) | Rules for setting up Klaviyo flows · Klaviyo flow 配置规则 |
+| [operate.md](operate.md) | How to let the AI use your browser or connect Klaviyo, and its rules · 怎么让 AI 操作浏览器、连接 Klaviyo，以及操作规则 |
 | [attribuly-setup.zip](attribuly-setup.zip) | Setup skill as a download · 配置 Skill 下载包 |
 
 Help center · 帮助中心：[English](https://attribuly.com/resources/help/) · [中文](https://attribuly.com/zh-CN/resources/help/)
