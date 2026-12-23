@@ -69,9 +69,9 @@ For Attribuly and your store admin, install the browser extension. The assistant
 
 | You use · 你在用 | Connect Klaviyo · 连接 Klaviyo |
 | --- | --- |
-| ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). Then start a new chat and paste the prompt below · 连好后新开对话，粘贴下面的提示词 |
+| ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). It can copy flows. After connecting, start a new chat and paste the prompt below · 可以复制 flow。连好后新开对话，粘贴下面的提示词 |
 | Claude | [Open Connectors · 打开连接器设置](https://claude.ai/settings/connectors) → Browse Connectors → Klaviyo |
-| Codex, Claude Code | Best for copying flows. The prompt installs the connection and opens the sign-in page for you · 最适合复制 flow。用下面的提示词，会自动安装并打开授权页 |
+| Codex, Claude Code | Just paste the prompt below. It installs the connection and opens the sign-in page for you · 直接粘贴下面的提示词，会自动安装并打开授权页 |
 
 
 ```text
