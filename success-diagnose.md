@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: diagnosis and product facts
 
-Guide version: 203ac8fe7568
+Guide version: b3c530ed55ae
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=203ac8fe7568 , which holds the rules for answering. Read that first.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=b3c530ed55ae , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: 203ac8fe7568`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: b3c530ed55ae`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/diagnose.md
 
@@ -183,4 +183,4 @@ Contact, address and shipping steps need Shopify Plus. For checkout start and pa
 - Affiliate connection asks for Transportation Identifier: long number = Order ID, short number = Order Number, mixed characters = Order Name.
 - Custom short-link domain: one per store. DNS can take 1–2 hours to verify. Use the values shown in Settings → Custom domain.
 
-End of guide: 203ac8fe7568
+End of guide: b3c530ed55ae

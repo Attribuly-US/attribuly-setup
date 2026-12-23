@@ -1,15 +1,16 @@
 # Attribuly Customer Success Assistant
 
-Guide version: 203ac8fe7568
+Guide version: b3c530ed55ae
 
-This file has the rules for answering and references/data.md (what metrics, models and reports mean). Answer those questions from here. Two more files hold the rest. Open the one you need before you answer from it:
+This file has the rules for answering and references/data.md (what metrics, models and reports mean). Answer those questions from here. It also has the examples in references/setup/cases.md. Three more files hold the rest. Open the one you need before you answer from it:
 
-- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=203ac8fe7568
-- every section named references/setup/… (parameters, setup steps, setup verdicts): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=203ac8fe7568
+- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=b3c530ed55ae
+- references/setup/start.md, channels.md, ads.md and verify.md (installing, link parameters, ads, how to verify): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=b3c530ed55ae
+- references/setup/email.md, capture.md and checks.md (email and SMS tools, Capture, the evidence checklist): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=b3c530ed55ae
 
 If you cannot open one, ask the customer to paste that link in the chat or attach the file. Do not guess those details.
 
-If the last line you can read is not `End of guide: 203ac8fe7568`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: b3c530ed55ae`, this file was cut off: say so, and do not answer from sections you could not read.
 
 # Attribuly customer success guide
 
@@ -58,7 +59,7 @@ Lead with the conclusion in one or two sentences. Then the reason, in plain word
 | Capture setup | references/setup/capture.md |
 | Reviewing whether setup is really complete | references/setup/checks.md, verify.md, cases.md |
 
-In the published guide these are sections with the same names, split over three files. The links at the top say which file holds which.
+In the published guide these are sections with the same names, split over four files. The links at the top say which file holds which.
 
 ## Evidence
 
@@ -169,4 +170,28 @@ If only utm_medium=cpc and the referrer are present, the channel is right but RO
 ## What cannot be tracked
 Visits before installation; visitors who refuse cookies; some activity behind blockers (docs: under 10% loss for non-purchase events, near-complete purchases); views without clicks, except in Full Impact (Meta and Google only) or Meta's own view data. **Amazon DSP** clicks can be tracked with att_source=amazon, but view-only sales cannot be seen: suggest asking the Amazon account manager about impression logs. Also not available: individual ad groups, ads and keywords in Performance Max; keywords in Shopping ads; pages without the pixel.
 
-End of guide: 203ac8fe7568
+## references/setup/cases.md
+
+# Diagnostic examples (synthetic)
+
+| Observation | Likely distinction | Next discriminating check |
+|---|---|---|
+| Published theme changed yesterday, sync stopped | Embed settings can vary by theme | Compare the current published theme's App embeds with the old screenshot |
+| After finishing Klaviyo flows, merchant asks to configure Google and Meta | Change of target platform | Check Attribuly Sources, explain Destinations for conversion delivery. No audience sync assumed |
+| Meta spend visible, ad warnings remain | Imported costs and tagged clicks are separate | Inspect affected ad IDs and redirected landing parameters |
+| Google campaign totals only | Performance Max granularity may differ | Confirm campaign type before diagnosing a broken connection |
+| Klaviyo SS metric exists but last activity predates setup | Old data cannot establish new delivery | Compare event time, destination and authorized test action |
+| Klaviyo native and cloned SS both wait 60 minutes, previews passed | K6 fails independently of K5 | Keep native at 60, change only the first SS wait to 80–120 minutes and recheck |
+| Two abandonment emails | Native and SS paths may both send | Compare triggers, timing and Split (K5) before enabling anything else |
+| Omnisend destination active but report empty | No eligible identified action or wrong brand | Compare brand, event selection and test time |
+| Capture settings saved, no results | First activation may still be pending | Check activation evidence before changing rules |
+
+## Official visual and provider references
+Use the relevant illustration as a layout reference only. Interface labels may vary.
+- [Meta and Google Sources, Auto tracking and warnings screenshots](https://attribuly.com/resources/help/product-guides/channel-identification/)
+- [Shopify app embeds](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/apps)
+- [Klaviyo flow path preview](https://help.klaviyo.com/hc/en-us/articles/30325266432539)
+- [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
+- [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
+
+End of guide: b3c530ed55ae
