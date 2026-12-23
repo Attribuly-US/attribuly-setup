@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: b95427993f40
+Guide version: 203ac8fe7568
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md , which holds the rules for answering. Read that first.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=203ac8fe7568 , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: b95427993f40`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 203ac8fe7568`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -304,4 +304,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: b95427993f40
+End of guide: 203ac8fe7568
