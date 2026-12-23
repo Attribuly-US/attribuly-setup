@@ -149,7 +149,7 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
    powershell.exe -Command "Start-Process cmd -ArgumentList '/k claude mcp login klaviyo'"
    ```
    Run plainly from a chat, the Claude Code login stops with "this isn't an interactive terminal". That is why it needs these forms.
-5. If no sign-in page opened, send the customer the link the command printed. On Windows with Claude Code you cannot read the new window, so ask them to open the link shown there or send you the error. The link works only while the command runs, up to 10 minutes. When they say they are done, check with the list command, and do not wait for the login command to end. Still failing: for Codex on Windows try the `Start-Process` form with `codex` instead of `claude`. Otherwise ask the customer to run the one login command in a terminal, or in Claude Code to type `/mcp` and choose klaviyo. "Command not found" in the new window: the command-line version is not installed, so use `/mcp` or install it first.
+5. If no sign-in page opened, send the customer the link the command printed. On Windows with Claude Code you cannot read the new window, so ask them to open the link shown there or send you the error. The link works only while the command runs, up to 10 minutes. When they say they are done, check with the list command, and do not wait for the login command to end. Still failing: for Codex on Windows try the `Start-Process` form with `codex` instead of `claude`. Otherwise ask the customer to run the one login command in a terminal, or in Claude Code on the command line to type `/mcp` and choose klaviyo. In the Claude desktop app they can connect it under Settings → Connectors instead. Use one of the two, not both. "Command not found" in the new window: the command-line version is not installed, so use `/mcp` or install it first.
 6. Check whether you have Klaviyo tools now. If not, ask the customer to quit the app fully, open it again, start a new chat and paste the sentence from "Start a new chat" above. For a first connection in Claude Code on the command line, `claude --continue` also works and keeps this chat. After changing store always use a new chat.
 
 **ChatGPT, full connection.** Klaviyo's guide describes adding its server yourself. We have not tested copying a flow this way. Open [Settings → Apps](https://chatgpt.com/#settings/Connectors) → **Advanced settings** → turn on **Developer mode** → **Create app** → Name: Klaviyo, MCP Server URL: `https://mcp.klaviyo.com/mcp`, Authentication: **OAuth** → tick **I understand and want to continue** → **Create** → approve. In a new chat choose it under **+ → More**. If the Klaviyo app is also connected, turn that one off so only one is used. Explain first that Developer mode lets ChatGPT use tools that change data, and let the customer decide. No such option: a plan or an admin may block it, so offer Codex or Claude.
@@ -167,19 +167,21 @@ They need the Owner, Admin or Manager role, or a custom role with Integrations p
 There is no one-click clone tool. Read the original flow and create a new draft from it. K5, K6 and U2 are rules in the setup guide: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md
 
 1. **Account.** Read the account details and tell the customer the account name. Wait for them to confirm it.
-2. **UTM first (U2).** Ask whether the account-wide UTM settings are done. If not, guide the customer to set them in Klaviyo before copying. Then read each message's own UTM switch, because turning on the account setting does not turn it on in existing messages. Changing a live message needs a yes.
+2. **UTM first (U2).** Ask whether the account-wide UTM settings are done. If not, guide the customer to set them in Klaviyo before copying. Then do "Original flows: UTM on" below.
 3. **Metric.** Find the matching metric, for example Added to Cart - Attribuly SS. Not there: stop and check event delivery first. It appears only after the first event arrives.
 4. **Choose.** List the flows and ask which one to copy. Copy only flows that exist, one at a time. If a flow already uses the SS metric, review that one instead of making a second.
 5. **Read.** Get the original flow with its full definition: trigger, trigger filters, profile filters, first Time Delay, every message and split.
    - **Recent data.** Read the last event and 30-day count of the original's trigger and of Placed Order. If either is zero, stop before planning. Have the customer check for real orders and the store's connection to Klaviyo. A new store may simply have none, so test with one order. Without this data the original flow, the duplicate check or the buyer exclusion cannot be relied on.
-   - A/B test, webhook, code step or trigger filter: tell the customer before planning. They may not copy, and a filter may use a field the SS event does not have. Let the customer decide whether to go on or copy it themselves.
+   - **Trigger filters.** For each one, read a few recent events of the SS metric and check that the same field exists with the same kind of values. Report field names and the filter's values only. Field exists: keep the filter. Different name or values: show the matching version and ask. Missing: never drop it silently. Say which shoppers the original leaves out and the copy would now message, and let the customer decide.
+   - A/B test, webhook or code step: tell the customer before planning, because they may not copy. Let the customer decide whether to go on or copy it themselves.
    - **Flow ID field for the Split.** It is `$flow`, and its value is the original flow's ID. We read this in a live flow and created a draft with it. Klaviyo's public pages do not document it, so if this account already has a K5 Split, compare with that.
    - Look up this account's own metric IDs for Received Email and, if the original sends SMS, Received Text Message.
 6. **Plan.** Show a table of original and copy, then ask for a yes:
    - trigger: the SS metric
-   - first Time Delay: original plus 20 to 60 minutes. Suggest 30. No delay at the start: ask, then add one
+   - first Time Delay: original plus 30 minutes. Anything from 20 to 60 extra is allowed if the customer prefers it. Do not say that 60 is required. No delay at the start: ask, then add one
    - original sends an SMS first and the email later: someone who cannot get the SMS has received nothing when the Split runs, and could get both emails. If the email does not follow the SMS directly, count the copy's first delay from the original's first email instead, and explain why
-   - Split right after it: Received Email, zero times, in the last 1 days, where Flow ID equals the original flow. If the original sends SMS, the same for Received Text Message, and both must be true. Match → the messages. No match → end. The definition is below
+   - re-entry: the same as the original. This is a separate setting from the Split window
+   - Split right after it: always **1 day**, even if the re-entry time or another copy in the account uses more. Received Email, zero times, in the last 1 days, where Flow ID equals the original flow. If the original sends SMS, the same for Received Text Message, and both must be true. Match → the messages. No match → end. The definition is below
    - every email and SMS: UTM tracking on (`add_tracking_params` true, keep utm_source=klaviyo and dm_pid if custom parameters are used), Smart Sending off (`smart_sending_enabled` false)
    - buyers excluded: keep the original's Placed Order filter. If it has none, point it out
    - name: the original name plus "- Attribuly SS"
@@ -203,6 +205,17 @@ There is no one-click clone tool. Read the original flow and create a new draft 
    - template IDs differ from the original's. If they are the same, tell the customer that edits would change both, and ask before cloning templates
    - sender and reply-to address. Klaviyo may fill an empty reply-to with the account default
    - a "has not been in this flow" filter points to the copy. If this cannot be confirmed, mark it unresolved
+
+### Original flows: UTM on, Smart Sending untouched
+
+The account setting does not turn UTM on in messages that already exist, so the original flows need it too.
+
+1. Read every live flow. List each email and SMS where `add_tracking_params` is off, with flow and message name. Also list messages with custom parameters that lack utm_source=klaviyo or dm_pid, and leave those for the customer to decide.
+2. Show the list and ask for one yes for the whole list. These flows are live, and links in later emails will change.
+3. Through the connection, change only `add_tracking_params` to true, one message at a time. An update sends the whole action, so keep every other value exactly as read.
+4. Read each one back. UTM is on, and the status, content, waits, filters and Smart Sending are the same as before. Any other difference: stop and tell the customer.
+
+**Smart Sending:** off in every copy and in Capture welcome. In the original flows keep the customer's own setting. Do not change it or suggest changing it.
 
 ### Customer checks in Klaviyo
 

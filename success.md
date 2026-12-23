@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant
 
-Guide version: f79b4ef427d6
+Guide version: b95427993f40
 
 This file covers answering, diagnosis, metrics and product facts. Every section named references/setup/… is in the setup file: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md . Open it before giving parameters, setup steps or a setup verdict. If you cannot open it, say so, ask the customer to attach it, and do not guess those details.
 
-If the last line you can read is not `End of guide: f79b4ef427d6`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: b95427993f40`, this file was cut off: say so, and do not answer from sections you could not read.
 
 # Attribuly customer success guide
 
@@ -341,4 +341,4 @@ Contact, address and shipping steps need Shopify Plus. For checkout start and pa
 - Affiliate connection asks for Transportation Identifier: long number = Order ID, short number = Order Number, mixed characters = Order Name.
 - Custom short-link domain: one per store. DNS can take 1–2 hours to verify. Use the values shown in Settings → Custom domain.
 
-End of guide: f79b4ef427d6
+End of guide: b95427993f40

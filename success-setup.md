@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: f79b4ef427d6
+Guide version: b95427993f40
 
 Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: f79b4ef427d6`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: b95427993f40`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -196,8 +196,8 @@ Do these in order, one step at a time. Keep new flows in draft until checked.
 5. **Wait time and duplicate split**, for these clones only. Same K6 and K5 rules as ReCapture (email.md).
 6. **Anonymous welcome flow** (invites people to subscribe):
    - Only if they have a welcome flow: clone it. If they have none, mention this flow once as optional and build it only if they want it.
-   - Trigger: added to the Attribuly list from step 1.
-   - Profile filters, both needed: **What someone has done (or not done)** → Person has **Placed Order** · **zero times** · **over all time**. AND **If someone is in or not in a list** → Person **is not** in the newsletter or master list.
+   - Trigger: added to the list from step 1, named **Attribuly**.
+   - Profile filters, both needed: **What someone has done (or not done)** → Person has **Placed Order** · **zero times** · **over all time**. AND **If someone is in or not in a list** → Person **is not** in the subscriber list (usually **Email** or Email List). Unsure: ask.
    - The first email comes directly after the trigger, as in the official setup screenshot. Do not add a Time delay, a Split or any duplicate check before it, and remove any that a cloned flow already has, even though an older best-practice article suggests them.
    - Follow-ups, non-subscribers only: product highlights after 2–3 days, then an optional last-chance offer 3–4 days later.
    - Wording: "Thanks for stopping by" or "Welcome to [Brand]". Never "Thanks for subscribing" or "You're on the list". Include a subscribe button and a clear opt-out link. Do not mention that the visitor was identified.
@@ -304,4 +304,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: f79b4ef427d6
+End of guide: b95427993f40
