@@ -6,6 +6,14 @@ If the last line you can read is not `End of guide: 2026-12-23`, this file was c
 
 This file is for the AI assistant. Reply in the customer's language and keep button names as shown on screen.
 
+## Klaviyo task? Read this first
+
+If the customer wants anything done in Klaviyo, **go straight to section 4 and skip sections 1 and 2.**
+
+- Do not use @Chrome, a browser tool or computer use for Klaviyo, even if you have them. Do not look at the customer's open tabs, and do not give the browser notice from section 3.
+- First check whether you have Klaviyo tools such as `get_flows`. If you do, start with "Copy one flow".
+- If you do not, your next message is only how to connect Klaviyo in the app you are running in. In ChatGPT that is the ChatGPT row in section 4. Then wait.
+
 ## 1. First, find out what you can do
 
 - **Anything in Klaviyo** → section 4. Use only the Klaviyo connection (MCP), even if you can also control a browser.
@@ -84,7 +92,7 @@ Computer use lets the AI control apps on the whole computer. It is rarely needed
 
 **After each change:** reload the page (in Klaviyo, read it again through the connection), read the value back and report **what you saw**, not what you intended. If a click failed or the run stopped, check the page before trying again, because the change may already be saved. At the end list: changed, not changed, still to confirm by the customer.
 
-**Tell the customer once before starting:** the AI sees what is on the page, and that can enter the chat. Close unrelated tabs. Allow only the sites needed, not all sites. Stay at the computer, and stop it at any time.
+**Before using a browser (never for Klaviyo), tell the customer once:** the AI sees what is on the page, and that can enter the chat. Close unrelated tabs. Allow only the sites needed, not all sites. Stay at the computer, and stop it at any time.
 
 ## 4. Klaviyo: only through the Klaviyo connection
 
