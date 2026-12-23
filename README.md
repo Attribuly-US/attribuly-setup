@@ -63,23 +63,23 @@ For Attribuly and your store admin, install the browser extension. The assistant
 
 **Claude's computer use cannot click inside browsers**, so use the extension. **Claude 的 computer use 不能点击浏览器**，请用插件。
 
-**Working in Klaviyo?** The assistant uses only Klaviyo's official connection (MCP), not the browser. Tell it which app you use and it gives you the right link. You sign in and approve once, then start a new chat. It can then copy a flow into a draft for you to check. If the connection fails, it stops and tells you.
+**Setting up Klaviyo?** Paste the prompt below. The assistant connects Klaviyo, asks once whether the store and flows are right, then makes the flow copies as drafts and gives you the links. It uses only Klaviyo's official connection (MCP), not the browser. You sign in, preview the drafts and decide when they go live.
 
-**要操作 Klaviyo？** 助手只用 Klaviyo 官方 MCP，不用浏览器。告诉它你用的是哪个 AI，它会给你对应的链接。登录授权一次，再新开对话，它就可以复制 flow，建成草稿给你检查。连接失败时会停下来告诉你。
+**要配置 Klaviyo？** 粘贴下面的提示词。助手会帮你连接 Klaviyo，确认一次店铺和要复制的 flow，然后建好草稿，把链接给你。它只用 Klaviyo 官方 MCP，不用浏览器。你负责登录、预览草稿，并决定什么时候上线。
 
 | You use · 你在用 | Connect Klaviyo · 连接 Klaviyo |
 | --- | --- |
 | ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). It may only read data. To copy flows see the [guide](operate.md) · 可能只能查看数据，要复制 flow 请看[说明](operate.md) |
 | Claude | [Open Connectors · 打开连接器设置](https://claude.ai/settings/connectors) → Browse Connectors → Klaviyo |
-| Codex, Claude Code | Paste the prompt below. It installs the connection and opens the sign-in page. You choose the store and approve · 粘贴下面的提示词，它会自动安装并打开授权页，你选好店铺点同意就行 |
+| Codex, Claude Code | Best for copying flows. The prompt installs the connection and opens the sign-in page for you · 最适合复制 flow。用下面的提示词，会自动安装并打开授权页 |
 
 
 ```text
-Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md and connect Klaviyo for me. Run the commands yourself and open the sign-in page. Then tell me the connected account name. Do not change anything in Klaviyo yet.
+Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md and set up Klaviyo for me by its rules.
 ```
 
 ```text
-请读取 https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md ，帮我连接 Klaviyo。命令由你来运行，并打开授权页。连好后告诉我账号名，先不要改动 Klaviyo 里的任何内容。
+请读取 https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md ，按里面的规则帮我完成 Klaviyo 配置。
 ```
 
 Stuck? Ask the assistant "How do I let you use my browser?" [Full guide](operate.md) · 不会设置？直接问助手「怎么让你操作我的浏览器？」[完整说明](operate.md)
