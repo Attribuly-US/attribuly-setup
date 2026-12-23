@@ -108,19 +108,59 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
 | Customer uses | Send this |
 | --- | --- |
 | **ChatGPT** | Open the [Klaviyo app](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4), connect and sign in. Enough for reading data. It may not be able to create flows. If they want to copy a flow, say so before they connect. No create tool: "ChatGPT, full connection" below, or Codex or Claude |
-| **Codex** | `codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp`, then `codex mcp login klaviyo`. If you can run commands, run them once the customer asks to connect and has switched store. That request is the yes. The sign-in page opens, or you get a link to pass on |
+| **Codex** | You run the commands, see "Codex and Claude Code" below |
 | **Claude web or desktop** | Open [Settings → Connectors](https://claude.ai/settings/connectors) → **Browse Connectors** → search **Klaviyo** → connect → **Approve** → **Allow**. In the Chrome side panel, check whether the Klaviyo tools appear. If not, use Claude web or desktop |
-| **Claude Code** | `claude mcp add --transport http klaviyo https://mcp.klaviyo.com/mcp`, start Claude Code, type `/mcp`, choose klaviyo and sign in |
+| **Claude Code** | You run the commands, see "Codex and Claude Code" below |
+
+**Codex and Claude Code: do it for them.** If you are Codex or Claude Code on the customer's own computer, do not ask which app. A chat with a cloud sandbox does not count. The customer's request to connect Klaviyo is the yes for these commands. Do not hand them a list of steps.
+
+1. If you already have Klaviyo tools, read the account name and ask if it is the right store. Yes: go on with the task. No: follow "Wrong account name" below.
+2. Otherwise run `codex mcp list` or `claude mcp list`:
+   - klaviyo is there and signed in: this chat is probably older than the connection. The list does not show which store it is. If the customer says it is the wrong one, follow "Wrong account name". Otherwise go to step 6
+   - there but not signed in: skip adding it, only log in
+   - not there: add it, then log in
+3. Tell the customer, then wait until they say the store is right (skip the question if they already did):
+   - they need the Owner, Admin or Manager role, or Integrations permission
+   - switch Klaviyo to the right store in the browser first
+   - the first page says "Codex" or "Claude" is requesting access and shows a yellow "Unverified third-party app" notice. That is expected when you just started this and the address is `127.0.0.1`, their own computer. If they did not start it: Cancel. "Allow Klaviyo to capture anonymized prompt intent" is optional and can be cleared
+   - that page shows no store name. After **Approve**, check the store on the next page before **Allow**
+   - on Windows with Claude Code a black window opens. Leave it open until they are done
+   - keep write actions on ask-every-time
+4. Run the matching commands yourself. If a permission prompt appears, or the sandbox blocks the network or the settings file, ask the customer to allow that one command.
+
+   **Codex, Mac and Windows.** Adding also starts the login. Run it in the background:
+   ```sh
+   codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp
+   ```
+   Already listed, or added but not signed in, log in only:
+   ```sh
+   codex mcp login klaviyo
+   ```
+   **Claude Code, Mac and Windows,** add:
+   ```sh
+   claude mcp add --transport http --scope user klaviyo https://mcp.klaviyo.com/mcp
+   ```
+   Claude Code login on **Mac**, in the background:
+   ```sh
+   sleep 600 | script -q /dev/null claude mcp login klaviyo
+   ```
+   Claude Code login on **Windows** (opens a new window):
+   ```sh
+   powershell.exe -Command "Start-Process cmd -ArgumentList '/k claude mcp login klaviyo'"
+   ```
+   Run plainly from a chat, the Claude Code login stops with "this isn't an interactive terminal". That is why it needs these forms.
+5. If no sign-in page opened, send the customer the link the command printed. On Windows with Claude Code you cannot read the new window, so ask them to open the link shown there or send you the error. The link works only while the command runs, up to 10 minutes. When they say they are done, check with the list command, and do not wait for the login command to end. Still failing: for Codex on Windows try the `Start-Process` form with `codex` instead of `claude`. Otherwise ask the customer to run the one login command in a terminal, or in Claude Code to type `/mcp` and choose klaviyo. "Command not found" in the new window: the command-line version is not installed, so use `/mcp` or install it first.
+6. Check whether you have Klaviyo tools now. If not, ask the customer to quit the app fully, open it again, start a new chat and paste the sentence from "Start a new chat" above. For a first connection in Claude Code on the command line, `claude --continue` also works and keeps this chat. After changing store always use a new chat.
 
 **ChatGPT, full connection.** Klaviyo's guide describes adding its server yourself. We have not tested copying a flow this way. Open [Settings → Apps](https://chatgpt.com/#settings/Connectors) → **Advanced settings** → turn on **Developer mode** → **Create app** → Name: Klaviyo, MCP Server URL: `https://mcp.klaviyo.com/mcp`, Authentication: **OAuth** → tick **I understand and want to continue** → **Create** → approve. In a new chat choose it under **+ → More**. If the Klaviyo app is also connected, turn that one off so only one is used. Explain first that Developer mode lets ChatGPT use tools that change data, and let the customer decide. No such option: a plan or an admin may block it, so offer Codex or Claude.
 
 They need the Owner, Admin or Manager role, or a custom role with Integrations permissions. No API key is needed, so never ask for one. Tell the customer to keep write actions on ask-every-time, because this connection can also delete flows and send campaigns.
 
 **If it does not work**
-- **Wrong account name:** stop, change nothing. Switch store in Klaviyo, disconnect and connect again. In Codex: `codex mcp logout klaviyo`, then `codex mcp login klaviyo`. Then quit the app fully and start a new chat, because an old chat can stay on the old account.
+- **Wrong account name:** stop, change nothing. Switch store in Klaviyo, disconnect and connect again. In Codex, once they have switched store, run `codex mcp logout klaviyo` and `codex mcp login klaviyo`. In Claude Code run `claude mcp logout klaviyo`, then its login command from step 4 of "Codex and Claude Code". Then quit the app fully and start a new chat, because an old chat can stay on the old account.
 - **Sign-in refused:** the first time, a Klaviyo Admin may have to approve the Klaviyo MCP server in **Integrations**.
 - **Worked before, stopped after 17 December 2026:** Klaviyo disconnected all connections made before then. Reconnect in the same place and sign in again. If there is no reconnect button, disconnect first.
-- **Several stores at the same time:** one connection per store, for example `https://mcp.klaviyo.com/mcp?company=store-name`. The name is only a label. The account chosen at sign-in decides.
+- **Several stores at the same time:** one connection per store, each with its own name, for example klaviyo-store-name with the address `"https://mcp.klaviyo.com/mcp?company=store-name"`. Keep the quotes in a terminal. The name is only a label. The account chosen at sign-in decides.
 
 ### Copy one flow
 

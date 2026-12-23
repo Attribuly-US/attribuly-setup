@@ -71,12 +71,15 @@ For Attribuly and your store admin, install the browser extension. The assistant
 | --- | --- |
 | ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). It may only read data. To copy flows see the [guide](operate.md) · 可能只能查看数据，要复制 flow 请看[说明](operate.md) |
 | Claude | [Open Connectors · 打开连接器设置](https://claude.ai/settings/connectors) → Browse Connectors → Klaviyo |
-| Codex | Run the two commands below, or ask Codex to run them · 运行下面两行，或让 Codex 帮你运行 |
-| Claude Code | See the [guide](operate.md) · 见[说明](operate.md) |
+| Codex, Claude Code | Paste the prompt below. It installs the connection and opens the sign-in page. You choose the store and approve · 粘贴下面的提示词，它会自动安装并打开授权页，你选好店铺点同意就行 |
 
-```sh
-codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp
-codex mcp login klaviyo
+
+```text
+Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md and connect Klaviyo for me. Run the commands yourself and open the sign-in page. Then tell me the connected account name. Do not change anything in Klaviyo yet.
+```
+
+```text
+请读取 https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md ，帮我连接 Klaviyo。命令由你来运行，并打开授权页。连好后告诉我账号名，先不要改动 Klaviyo 里的任何内容。
 ```
 
 Stuck? Ask the assistant "How do I let you use my browser?" [Full guide](operate.md) · 不会设置？直接问助手「怎么让你操作我的浏览器？」[完整说明](operate.md)
