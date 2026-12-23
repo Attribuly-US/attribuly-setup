@@ -8,7 +8,7 @@
 | Google campaign totals only | Performance Max granularity may differ | Confirm campaign type before diagnosing a broken connection |
 | Klaviyo SS metric exists but last activity predates setup | Old data cannot establish new delivery | Compare event time, destination and authorized test action |
 | Klaviyo native and cloned SS both wait 60 minutes, previews passed | K6 fails independently of K5 | Keep native at 60, change only the first SS wait to 80–120 minutes and recheck |
-| Two abandonment emails | Native and SS paths may both send | Compare triggers, timing and native-event split before enabling anything else |
+| Two abandonment emails | Native and SS paths may both send | Compare triggers, timing and Split (K5) before enabling anything else |
 | Omnisend destination active but report empty | No eligible identified action or wrong brand | Compare brand, event selection and test time |
 | Capture settings saved, no results | First activation may still be pending | Check activation evidence before changing rules |
 
