@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: diagnosis and product facts
 
-Guide version: 113ccefda134
+Guide version: 6f76a54fa8b8
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=113ccefda134 , which holds the rules for answering. Read that first.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=6f76a54fa8b8 , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: 113ccefda134`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 6f76a54fa8b8`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/diagnose.md
 
@@ -35,13 +35,13 @@ A sudden step on one date suggests a change or outage. A slow drift suggests tra
 
 ## Symptoms
 
-### Attribuly shows fewer (or more) sales than Meta / Google
-Usually definition. Each platform claims the whole sale if it touched it, and Meta also counts people who only viewed an ad (commonly 7-day click + 1-day view). Attribuly's default linear model splits one order among all non-direct clicks. Example: a $100 order after a Meta click and a Google click. Meta reports $100, Google reports $100, Attribuly gives $50 each. The store received $100, not $200.
+### Attribuly shows fewer (or more) sales than Meta, Google, TikTok or another platform
+**Answer "which do I trust" or "did you miss orders" in the first sentence: for budget and comparing channels, use Attribuly.** This holds for every platform: each claims the whole sale if it touched it, so the same order is counted twice. Then give the example, using the platform asked about. Meta also counts people who only viewed an ad (commonly 7-day click + 1-day view). Others have their own rules: check the setting, never assume Meta's. Google conversions may include non-purchases. Attribuly's default linear model splits one order among all non-direct clicks. Example: a $100 order after a Meta click and a Google click. Meta reports $100, Google reports $100, Attribuly gives $50 each. The store received $100, not $200.
 - For comparison with a platform's own number: Ads Attribution → Full Credit model, plus the "including view-through" columns for Meta.
-- For deciding where budget goes across channels: one model for all channels in Attribuly. For optimisation inside one platform, that platform's trend is still useful.
+- Keep one Attribuly model for all channels. A platform's own trend is still useful for comparing ads inside it.
 - There is no official "normal" gap. Do not invent a percentage.
-- Health check: compare by campaign. If some campaigns are close and others far apart, setup is generally sound, and the far ones deserve a look at Ad tracking warnings. If **every** campaign is far lower, or a campaign shows spend with zero attributed orders, suspect missing parameters → setup/channels.md.
-- Neither side is "the truth". View-only influence is not visible in click models, so a video or awareness campaign can be undervalued.
+- Health check: compare by campaign. If you can open the dashboard, do this and read Ad tracking warnings yourself before asking for a screenshot. If some campaigns are close and others far apart, setup is generally sound, and the far ones deserve a look at Ad tracking warnings. If **every** campaign is far lower, or a campaign shows spend with zero attributed orders, suspect missing parameters → setup/channels.md.
+- Do not say Attribuly is always right or the platform is wrong. If parameters are missing, fix that before trusting the gap. Click models miss view-only influence, so video or awareness campaigns can look too low.
 
 ### Differs from Shopify
 - Total orders should agree. Shopify's **source** of an order can differ, because it looks at the current session and does not look back at earlier visits.
@@ -183,4 +183,4 @@ Contact, address and shipping steps need Shopify Plus. For checkout start and pa
 - Affiliate connection asks for Transportation Identifier: long number = Order ID, short number = Order Number, mixed characters = Order Name.
 - Custom short-link domain: one per store. DNS can take 1–2 hours to verify. Use the values shown in Settings → Custom domain.
 
-End of guide: 113ccefda134
+End of guide: 6f76a54fa8b8
