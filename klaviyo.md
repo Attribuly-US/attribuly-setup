@@ -1,14 +1,15 @@
 # Attribuly: set up Klaviyo flows
 
-Guide version: 1cbe297d. Checked against official Klaviyo, OpenAI and Anthropic pages on 2026-12-23.
+Guide version: ebbf20ab. Checked against official Klaviyo, OpenAI and Anthropic pages on 2026-12-23.
 
-If the last line you can read is not `End of guide: 1cbe297d`, this file was cut off: say so and change nothing.
+If the last line you can read is not `End of guide: ebbf20ab`, this file was cut off: say so and change nothing.
 
 This file is for the AI assistant. Reply in the customer's language and keep button names as shown on screen. It has every rule needed to create the flows, so do not open another file first. Only Codex and Claude Code need a second file, for connecting.
 
 ## Start here
 
 - **Use only the Klaviyo connection (MCP)**, `https://mcp.klaviyo.com/mcp`. Never use @Chrome, a browser tool, computer use, a script or a direct API call for Klaviyo, and do not look at the customer's open tabs.
+- **Do not use Klaviyo Composer.** It uses the customer's Composer credits, and these rules are written for the direct tools. If the customer's message already says no Composer, that is their answer: do not ask again. If a Klaviyo tool still requires you to ask, ask in one line and recommend the direct tools. Use Composer only if the customer chooses it.
 - **You have Klaviyo tools** such as `get_flows`: go to "Copy one flow".
 - **You do not:** your next message is only how to connect in the app you are running in, from "Connect Klaviyo" near the end. Then wait. Codex and Claude Code run the commands themselves instead, see the same section.
 
@@ -59,23 +60,39 @@ There is no one-click clone tool. Read the original flow and create a new draft 
    - buyers excluded: keep the original's Placed Order filter. If it has none, point it out
    - name: the original name plus "- Attribuly SS". If the name suggests another type, add the real one, for example "Abandoned cart (checkout) - Attribuly SS"
    - everything else unchanged
-7. **Create** the new flow with every message in draft. In our tests Klaviyo made its own copy of each email template at this point, so do not clone templates first. Give each action a `temporary_id`, update the links between actions, and remove the old IDs.
-   Take the field names around it, such as how an action holds its condition and links its Yes and No paths, from the `create_flow` tool's own schema and from `get_flow` on a flow in this account. Never guess them.
+7. **Create** the new flow with every message in draft. In our tests Klaviyo made its own copy of each email template at this point, so do not clone templates first.
 
-   The Split's condition, which goes in the `conditional-split` action. That is only the API's name for a Split. With this zero-times condition a match goes to the messages. Some older copies use another rule: Person has the native event, at least once, since starting this flow. There a match (Yes) ends and No goes to the messages. Both rules work, but never mix their directions.
+   **The `create_flow` tool may show no fields, only `body: unknown`. That is not a reason to stop.** Use the format below. It follows Klaviyo's public Create Flow API, so it is not a guess. Start from the original's definition (`get_flow`, with the additional field `definition`) and change only this:
+   - keep only `type`, `name` and `definition`. Remove `relationships`, `created`, `updated`, `status` and `trigger_type`
+   - in each action rename `id` to `temporary_id` and keep the value. Remove `id` inside `message`
+   - trigger `id`: the SS metric. The same for `metric_id` inside `trigger_filter`
+   - insert the Split after the first delay and point the links to it
+   - set the values from step 6. Copy every other field and type exactly as read
 
    ```json
-   {"condition_groups": [{"conditions": [{
-     "type": "profile-metric",
-     "metric_id": "RECEIVED_EMAIL_METRIC_ID",
-     "measurement": "count",
-     "measurement_filter": {"type": "numeric", "operator": "equals", "value": 0},
-     "timeframe_filter": {"type": "date", "operator": "in-the-last", "unit": "day", "quantity": 1},
-     "metric_filters": [{"property": "$flow", "filter": {"type": "string", "operator": "equals", "value": "ORIGINAL_FLOW_ID"}}]
-   }]}]}
+   {"data": {"type": "flow", "attributes": {"name": "NAME", "definition": {
+     "triggers": [{"type": "metric", "id": "SS_METRIC_ID", "trigger_filter": null}],
+     "profile_filter": "AS READ", "reentry_criteria": "AS READ",
+     "entry_action_id": "wait",
+     "actions": [
+       {"temporary_id": "wait", "type": "time-delay", "links": {"next": "split"},
+        "data": {"unit": "minutes", "value": 75}},
+       {"temporary_id": "split", "type": "conditional-split",
+        "links": {"next_if_true": "FIRST_MESSAGE", "next_if_false": null},
+        "data": {"profile_filter": {"condition_groups": [{"conditions": [{
+          "type": "profile-metric", "metric_id": "RECEIVED_EMAIL_METRIC_ID", "measurement": "count",
+          "measurement_filter": {"type": "numeric", "operator": "equals", "value": 0},
+          "timeframe_filter": {"type": "date", "operator": "in-the-last", "unit": "day", "quantity": 1},
+          "metric_filters": [{"property": "$flow", "filter": {"type": "string", "operator": "equals", "value": "ORIGINAL_FLOW_ID"}}]
+        }]}]}}},
+       {"temporary_id": "FIRST_MESSAGE", "type": "send-email", "links": {"next": null},
+        "data": {"status": "draft", "message": {"template_id": "AS READ", "smart_sending_enabled": false, "add_tracking_params": true}}}
+     ]}}}}
    ```
 
-   For SMS add a second group to `condition_groups` with the Received Text Message metric ID. Do not put it in the same group: groups are joined by AND, conditions inside one group by OR.
+   - For SMS add a second group to `condition_groups` with the Received Text Message metric ID. Not in the same group: groups are joined by AND, conditions inside one group by OR. SMS actions are `send-sms`.
+   - Capture welcome: trigger `{"type": "list", "id": "LIST_ID"}`. Its profile filter has two groups: a `profile-metric` condition like the one above for Placed Order, with `"timeframe_filter": {"type": "date", "operator": "alltime"}` and no `metric_filters`, and `{"type": "profile-group-membership", "is_member": false, "group_ids": ["SUBSCRIBER_LIST_ID"]}`.
+   - Some older copies use another Split rule: Person has the native event, at least once, since starting this flow. There Yes ends and No goes to the messages. Never mix the two directions.
 8. **Read it back** and compare every setting from step 6. For the Split check the metric IDs, `$flow`, the original flow's ID, 0 times, 1 day, the AND between email and SMS, and where both paths lead. Report any difference. If the call fails or times out, follow "If something fails". Also check:
    - template IDs differ from the original's. If they are the same, report that edits would change both emails
    - sender and reply-to address. Klaviyo may fill an empty reply-to with the account default
@@ -138,4 +155,4 @@ After connecting, ask them to start a new chat (not the small chat window on the
 
 **Wrong account:** change nothing. They switch store in Klaviyo, disconnect, connect again and start a new chat.
 
-End of guide: 1cbe297d
+End of guide: ebbf20ab

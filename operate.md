@@ -115,7 +115,7 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
 
    ```text
    Read this guide first. If you cannot read it to the end, stop and tell me:
-   https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
+   https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
 
    Use Klaviyo to tell me the connected account name and whether you have a tool to create flows. Change nothing.
    ```
@@ -183,15 +183,15 @@ They need the Owner, Admin or Manager role, or a custom role with Integrations p
 
 All rules for copying flows, Capture welcome, UTM and the final report are in one short file. Read it to the end before you change anything in Klaviyo:
 
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
 
 If you cannot open it, ask the customer to paste this in a new chat:
 
 ```text
 Read this guide first. If you cannot read it to the end, stop and tell me:
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
 
-Then set up Klaviyo for me by its rules.
+Then set up Klaviyo for me by its rules. Use the direct Klaviyo tools, not Klaviyo Composer.
 ```
 
 ## Official pages

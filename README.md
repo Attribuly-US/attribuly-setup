@@ -76,16 +76,16 @@ For Attribuly and your store admin, install the browser extension. The assistant
 
 ```text
 Read this guide first. If you cannot read it to the end, stop and tell me:
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
 
-Then set up Klaviyo for me by its rules.
+Then set up Klaviyo for me by its rules. Use the direct Klaviyo tools, not Klaviyo Composer.
 ```
 
 ```text
 请先读取这份指南，读不到或读不完整就停下来告诉我：
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=1cbe297d
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
 
-然后按里面的规则帮我完成 Klaviyo 配置。
+然后按里面的规则帮我完成 Klaviyo 配置。用 Klaviyo 的直接连接工具，不用 Composer。
 ```
 
 Stuck? Ask the assistant "How do I let you use my browser?" [Full guide](operate.md) · 不会设置？直接问助手「怎么让你操作我的浏览器？」[完整说明](operate.md)
