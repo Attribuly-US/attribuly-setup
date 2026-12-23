@@ -111,7 +111,16 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
 1. **Ask which app they use**, unless they already said or you can tell: "Which one are you using: ChatGPT, Codex, Claude or Claude Code?"
 2. **Send only that row**, with its link or command. Do not list the others.
 3. **Before they sign in**, ask them to switch to the right store in Klaviyo in the same browser. They sign in, choose the account and approve. That part is always theirs.
-4. **Start a new chat.** Give them this to paste, in their language: "Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md. Use Klaviyo to tell me the connected account name and whether you have a tool to create flows. Change nothing." Continue once they confirm the account.
+4. **Start a new chat.** Give them this to paste, in their language. Keep the link on its own line, because punctuation right after it can break it:
+
+   ```text
+   Read this guide first. If you cannot read it, stop and tell me:
+   https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md
+
+   Use Klaviyo to tell me the connected account name and whether you have a tool to create flows. Change nothing.
+   ```
+
+   Continue once they confirm the account.
 
 | Customer uses | Send this |
 | --- | --- |
