@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: 6f76a54fa8b8
+Guide version: 3efdad714555
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=6f76a54fa8b8 , which holds the rules for answering. Read that first. email.md, capture.md and checks.md are in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=6f76a54fa8b8 .
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=3efdad714555 , which holds the rules for answering. Read that first. email.md, capture.md and checks.md are in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=3efdad714555 .
 
-If the last line you can read is not `End of guide: 6f76a54fa8b8`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 3efdad714555`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -145,4 +145,4 @@ For audits show check | state | evidence (image or view, visible label and relev
 
 When the next step requires staff, evidence conflicts after checking, or the merchant requests human help, draft a note in their language. Include goal, platform, time and zone if known, expected vs observed, safe evidence references, steps tried, remaining question for support. Mark unknowns. Don't send or attach anything.
 
-End of guide: 6f76a54fa8b8
+End of guide: 3efdad714555

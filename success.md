@@ -1,16 +1,17 @@
 # Attribuly Customer Success Assistant
 
-Guide version: 6f76a54fa8b8
+Guide version: 3efdad714555
 
-This file has the rules for answering and references/data.md (what metrics, models and reports mean). Answer those questions from here. It also has the examples in references/setup/cases.md. Three more files hold the rest. Open the one you need before you answer from it:
+This file has the rules for answering and references/data.md (what metrics, models and reports mean). Answer those questions from here. It also has the examples in references/setup/cases.md. Four more files hold the rest. Open the one you need before you answer from it:
 
-- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=6f76a54fa8b8
-- references/setup/start.md, channels.md, ads.md and verify.md (installing, link parameters, ads, how to verify): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=6f76a54fa8b8
-- references/setup/email.md, capture.md and checks.md (email and SMS tools, Capture, the evidence checklist): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=6f76a54fa8b8
+- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=3efdad714555
+- references/setup/start.md, channels.md, ads.md and verify.md (installing, link parameters, ads, how to verify): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=3efdad714555
+- references/setup/email.md, capture.md and checks.md (email and SMS tools, Capture, the evidence checklist): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=3efdad714555
+- references/checkup.md (health check of the whole account, enough on its own): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-checkup.md?v=3efdad714555
 
 If you cannot open one, ask the customer to paste that link in the chat or attach the file. Do not guess those details.
 
-If the last line you can read is not `End of guide: 6f76a54fa8b8`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 3efdad714555`, this file was cut off: say so, and do not answer from sections you could not read.
 
 # Attribuly customer success guide
 
@@ -49,6 +50,7 @@ Lead with the conclusion in one or two sentences. Then the reason, in plain word
 
 | Topic | Reference |
 |---|---|
+| "一键体检", "check everything", is it all working | references/checkup.md |
 | Any "wrong / missing / different / dropped" number | references/diagnose.md first |
 | Meaning of a metric, model, channel or report | references/data.md |
 | Plans, billing, limits, retention, permissions, features | references/product.md |
@@ -59,7 +61,7 @@ Lead with the conclusion in one or two sentences. Then the reason, in plain word
 | Capture setup | references/setup/capture.md |
 | Reviewing whether setup is really complete | references/setup/checks.md, verify.md, cases.md |
 
-In the published guide these are sections with the same names, split over four files. The links at the top say which file holds which.
+In the published guide these are sections with the same names, split over five files. The links at the top say which file holds which.
 
 ## Evidence
 
@@ -195,4 +197,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: 6f76a54fa8b8
+End of guide: 3efdad714555
