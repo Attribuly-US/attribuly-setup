@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: 80db2a045a37
+Guide version: 69bb76866e31
 
 Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: 80db2a045a37`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 69bb76866e31`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -131,7 +131,7 @@ One account-level setup serves ordinary campaigns, native flows, ReCapture clone
 
 Confirm: send a **new** email to a test profile, click a link, and check the final address has utm_source=klaviyo and dm_pid. Then find the visit in Attribuly under Email. Emails sent before this setup cannot be tracked afterwards. dm_pid identifies a person: hide its value in screenshots.
 
-Telling results apart: every Klaviyo email shares the source klaviyo, so the flow name in utm_campaign is what separates them. Suggest clear names, e.g. "Abandoned cart - Attribuly SS" and "Capture welcome". This naming is our suggestion, not an official rule.
+Telling results apart: every Klaviyo email shares the source klaviyo, so the flow name in utm_campaign is what separates them. Suggest clear names, e.g. "Abandoned cart - Attribuly SS" and "Capture welcome". This naming is our suggestion, not an official rule. ReCapture flow revenue and Capture revenue are in Attribuly → Shopper Identification → Recapture and Capture.
 
 [Klaviyo configuration guide with screenshots](https://attribuly.com/resources/help/configuration-guides/recapture-klaviyo/)
 
@@ -290,4 +290,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: 80db2a045a37
+End of guide: 69bb76866e31
