@@ -1,8 +1,8 @@
 # Attribuly: let your AI do the steps for you
 
-Guide version: 2026-12-23. Checked against official OpenAI, Anthropic and Klaviyo pages that day. Menus change, so follow the customer's screen if it differs.
+Guide version: 4f39e4e3. Checked against official OpenAI, Anthropic and Klaviyo pages on 2026-12-23. Menus change, so follow the customer's screen if it differs.
 
-If the last line you can read is not `End of guide: 2026-12-23`, this file was cut off: say so.
+If the last line you can read is not `End of guide: 4f39e4e3`, this file was cut off: say so.
 
 This file is for the AI assistant. Reply in the customer's language and keep button names as shown on screen.
 
@@ -115,7 +115,7 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
 
    ```text
    Read this guide first. If you cannot read it to the end, stop and tell me:
-   https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
+   https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=4f39e4e3
 
    Use Klaviyo to tell me the connected account name and whether you have a tool to create flows. Change nothing.
    ```
@@ -183,13 +183,13 @@ They need the Owner, Admin or Manager role, or a custom role with Integrations p
 
 All rules for copying flows, Capture welcome, UTM and the final report are in one short file. Read it to the end before you change anything in Klaviyo:
 
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=4f39e4e3
 
 If you cannot open it, ask the customer to paste this in a new chat:
 
 ```text
 Read this guide first. If you cannot read it to the end, stop and tell me:
-https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=ebbf20ab
+https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=4f39e4e3
 
 Then set up Klaviyo for me by its rules. Use the direct Klaviyo tools, not Klaviyo Composer.
 ```
@@ -198,4 +198,4 @@ Then set up Klaviyo for me by its rules. Use the direct Klaviyo tools, not Klavi
 
 [ChatGPT extension](https://learn.chatgpt.com/docs/chrome-extension) · [ChatGPT built-in browser](https://help.openai.com/en/articles/20001277) · [ChatGPT cloud browser](https://help.openai.com/en/articles/20001280) · [ChatGPT computer use](https://learn.chatgpt.com/docs/computer-use) · [Claude in Chrome](https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome) · [Claude computer use](https://support.claude.com/en/articles/14128542) · [Connect Klaviyo MCP](https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server) · [Klaviyo MCP tools](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server_available_tools) · [Klaviyo Flows API](https://developers.klaviyo.com/en/reference/flows_api_overview) · [Claude Code with Chrome](https://code.claude.com/docs/en/chrome)
 
-End of guide: 2026-12-23
+End of guide: 4f39e4e3

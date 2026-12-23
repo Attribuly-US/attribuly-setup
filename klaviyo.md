@@ -1,8 +1,8 @@
 # Attribuly: set up Klaviyo flows
 
-Guide version: ebbf20ab. Checked against official Klaviyo, OpenAI and Anthropic pages on 2026-12-23.
+Guide version: 4f39e4e3. Checked against official Klaviyo, OpenAI and Anthropic pages on 2026-12-23.
 
-If the last line you can read is not `End of guide: ebbf20ab`, this file was cut off: say so and change nothing.
+If the last line you can read is not `End of guide: 4f39e4e3`, this file was cut off: say so and change nothing.
 
 This file is for the AI assistant. Reply in the customer's language and keep button names as shown on screen. It has every rule needed to create the flows, so do not open another file first. Only Codex and Claude Code need a second file, for connecting.
 
@@ -149,10 +149,10 @@ Send only the row for the customer's app. Before they sign in, ask them to switc
 | --- | --- |
 | **ChatGPT** | Send the [Klaviyo app](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4) link to connect. In our test it had a tool to create flows. If theirs does not, offer Codex or Claude |
 | **Claude web or desktop** | [Settings → Connectors](https://claude.ai/settings/connectors) → **Browse Connectors** → **Klaviyo** → connect → **Approve** → **Allow** |
-| **Codex, Claude Code** | You run the commands yourself. Read "Codex and Claude Code: do it for them" in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md |
+| **Codex, Claude Code** | You run the commands yourself. Read "Codex and Claude Code: do it for them" in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md?v=4f39e4e3 |
 
 After connecting, ask them to start a new chat (not the small chat window on the Klaviyo app page) and paste their first message again. In ChatGPT, if the tools are missing there, choose Klaviyo under **+**.
 
 **Wrong account:** change nothing. They switch store in Klaviyo, disconnect, connect again and start a new chat.
 
-End of guide: ebbf20ab
+End of guide: 4f39e4e3

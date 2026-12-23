@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: email, Capture and checklist
 
-Guide version: b3c530ed55ae
+Guide version: af559ba564ea
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=b3c530ed55ae , which holds the rules for answering. Read that first. For a setup check also open https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=b3c530ed55ae : it holds verify.md (what each state means), ads.md, channels.md and start.md.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=af559ba564ea , which holds the rules for answering. Read that first. For a setup check also open https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=af559ba564ea : it holds verify.md (what each state means), ads.md, channels.md and start.md.
 
-If the last line you can read is not `End of guide: b3c530ed55ae`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: af559ba564ea`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/email.md
 
@@ -160,4 +160,4 @@ Select rows by requested outcome. Each row is independent. For end-to-end checks
 | C2 | Capture activation | Explicit enabled status or staff confirmation visible for target store | Check first activation |
 | C3 | Capture result | Relevant new identification result after activation | Check eligibility and reporting period |
 
-End of guide: b3c530ed55ae
+End of guide: af559ba564ea
