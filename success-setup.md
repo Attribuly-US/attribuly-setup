@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: af559ba564ea
+Guide version: 113ccefda134
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=af559ba564ea , which holds the rules for answering. Read that first. email.md, capture.md and checks.md are in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=af559ba564ea .
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=113ccefda134 , which holds the rules for answering. Read that first. email.md, capture.md and checks.md are in https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=113ccefda134 .
 
-If the last line you can read is not `End of guide: af559ba564ea`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 113ccefda134`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -72,14 +72,33 @@ Verify: open the tagged link once, check the final address still has the paramet
 # Meta / Facebook and Google Ads
 
 ## Choose the outcome from the latest question
-For general ad setup, explain both directions. Start by checking Google Ads and Facebook under Attribuly → Connections → Sources. Already connected? Continue from the next missing check. Check each platform separately.
+To connect ad accounts, start with the direct links below. For general ad setup, mention both directions in one sentence and start with the links too. Already connected? Continue from the next missing check. Check each platform separately.
 - Spend, click tracking or ROAS → reporting below. Skip outbound setup for reporting alone.
 - Send store events back to ad platforms → Destinations below. No Klaviyo segment or Auto tracking prerequisite. For both goals cover both paths.
 - Audience lists are a separate request. Do not propose ad creation or ad spend as setup steps.
 
+## Connect ad accounts with direct links
+
+Use this when the customer wants to connect ad platforms. Nothing in this section turns on Auto tracking or Destinations.
+
+1. Ask once which to connect, several allowed: Meta, Google Ads, TikTok, Bing, Pinterest, Snapchat, LinkedIn. Skip this if already named.
+2. Before the first link say: at the Attribuly login choose **email** and tick **Keep me signed in for 30 days** (not on a shared computer). Otherwise each link may ask for login again.
+3. Send **one link only**, on its own line. Never list all the links or have two open: Attribuly remembers only the last page opened before store selection.
+
+`https://app.attribuly.com/cherry/#/integrations/PLATFORM?autoConnect=true`
+
+Replace PLATFORM with meta, google, tiktok, bing, pinterest, snapchat or linkedin. Send the finished link, never the placeholder.
+
+4. Say what will happen: choose the store to set up (it is normal to be asked each time), then the platform's authorization page opens. The customer signs in, approves and selects the ad account. Never ask for a password or code.
+5. Wait for the customer. If they only say it is done, ask whether the page shows connected with the right store and ad account. Send the next link only after they confirm both, in a separate message.
+
+If it lands on the home page, open the same link again. If no authorization page appears after choosing the store, allow pop-ups for app.attribuly.com in the browser or click the connect button on that platform's page. If the link fails, use Connections → Sources. GA4 has no such link or authorization: in Connections → Destinations → GA4 the customer enters a Measurement ID and Measurement Protocol API secret themselves, never in chat. If another tool already sends purchases to that property, do not add it: they would count twice.
+
+After the last one continue with the tracking checks below for each platform. Offer Destinations only if the customer wants events sent back.
+
 ## Reporting and click attribution
 
-1. In Connections → Sources (or Sources), find Facebook/Meta or Google Ads. Choose the matching provider, review requested access, authorize in the provider's own window and select the intended advertising account. Confirm the correct account appears connected. If absent, check account access with the admin before reconnecting.
+1. Connect the account with the direct links above. Confirm the correct account appears connected. If absent, check account access with the admin before reconnecting.
 2. Check whether ad identifiers are already passed. Auto tracking can edit tracking parameters on active ads. Review existing templates, redirects and third-party trackers with the campaign owner before enabling. Preserve existing UTMs. Some edits may trigger ad review. If the template is managed elsewhere, pause changes and consult the guide.
 3. Check All Attribution → Ad tracking warnings after processing. For flagged ads, inspect the tracking parameters and whether redirects strip them. Meta uses an ad ID such as {{ad.id}}, Google Ads uses {creative} where supported. Do not paste one provider's template into another. Check spend for a period with known activity and verify a tagged visit maps to the expected campaign. No warnings alone cannot prove attribution. For ROAS, also check an eligible attributed purchase and corresponding spend. Google Performance Max may lack ad-level detail.
 
@@ -126,4 +145,4 @@ For audits show check | state | evidence (image or view, visible label and relev
 
 When the next step requires staff, evidence conflicts after checking, or the merchant requests human help, draft a note in their language. Include goal, platform, time and zone if known, expected vs observed, safe evidence references, steps tried, remaining question for support. Mark unknowns. Don't send or attach anything.
 
-End of guide: af559ba564ea
+End of guide: 113ccefda134

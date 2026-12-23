@@ -1,16 +1,16 @@
 # Attribuly Customer Success Assistant
 
-Guide version: af559ba564ea
+Guide version: 113ccefda134
 
 This file has the rules for answering and references/data.md (what metrics, models and reports mean). Answer those questions from here. It also has the examples in references/setup/cases.md. Three more files hold the rest. Open the one you need before you answer from it:
 
-- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=af559ba564ea
-- references/setup/start.md, channels.md, ads.md and verify.md (installing, link parameters, ads, how to verify): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=af559ba564ea
-- references/setup/email.md, capture.md and checks.md (email and SMS tools, Capture, the evidence checklist): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=af559ba564ea
+- references/diagnose.md (wrong, missing or different data) and references/product.md (plans, billing, features): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=113ccefda134
+- references/setup/start.md, channels.md, ads.md and verify.md (installing, link parameters, ads, how to verify): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=113ccefda134
+- references/setup/email.md, capture.md and checks.md (email and SMS tools, Capture, the evidence checklist): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=113ccefda134
 
 If you cannot open one, ask the customer to paste that link in the chat or attach the file. Do not guess those details.
 
-If the last line you can read is not `End of guide: af559ba564ea`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 113ccefda134`, this file was cut off: say so, and do not answer from sections you could not read.
 
 # Attribuly customer success guide
 
@@ -194,4 +194,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: af559ba564ea
+End of guide: 113ccefda134

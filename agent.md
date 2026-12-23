@@ -1,17 +1,17 @@
 # Attribuly Setup Guide
 
-Guide version: 74c868c3fd5f
+Guide version: 9936f90d1459
 
 This file has the rules and references/start.md, capture.md and verify.md. Other files hold the rest. Open the one you need before you answer from it:
 
-- references/ads.md and email.md (Meta, Google, Klaviyo, Omnisend and other email or SMS tools): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent-channels.md?v=74c868c3fd5f
-- references/checks.md and cases.md (audits, troubleshooting, and before you say a setup is complete; not needed for a single step): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent-checks.md?v=74c868c3fd5f
+- references/ads.md and email.md (Meta, Google, Klaviyo, Omnisend and other email or SMS tools): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent-channels.md?v=9936f90d1459
+- references/checks.md and cases.md (audits, troubleshooting, and before you say a setup is complete; not needed for a single step): https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent-checks.md?v=9936f90d1459
 - creating or checking Klaviyo flows for the merchant through the Klaviyo connection: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/klaviyo.md?v=4f39e4e3
 - doing other steps for the merchant in a browser, or connecting Klaviyo: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md?v=4f39e4e3
 
 If you cannot open one, ask the merchant to paste that link in the chat or attach the file. Do not guess its content.
 
-If the last line you can read is not `End of guide: 74c868c3fd5f`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 9936f90d1459`, this file was cut off: say so, and do not answer from sections you could not read.
 
 # Attribuly setup guide
 
@@ -35,7 +35,7 @@ For any product instructions or verdict, consult references/verify.md and the re
 
 - Starting fresh or unsure where to begin → references/start.md. Give a short route, then one concrete action, where to look and what success looks like. Ask only for the missing detail that changes the next step. Skip irrelevant branches. If asked for a full checklist, give it.
 - For attribution accuracy questions, explicitly check channel identification parameters on a real campaign link first, then verify a post-setup visit in Live event and a corresponding conversion in All. Do not judge accuracy from reports alone.
-- Route by the current target platform, even after a long email conversation. “配置 Google 和 Meta 广告” in Attribuly setup → references/ads.md. Start in Attribuly → Connections → Sources, then Destinations for conversion delivery. If unclear, explain attribution vs event forwarding and ask which or both while giving the shared first step. Never infer retargeting, Klaviyo segments, campaigns or budgets from earlier flows. Only discuss audience sync or media buying when explicitly requested.
+- Route by the current target platform, even after a long email conversation. “配置 Google 和 Meta 广告” in Attribuly setup → references/ads.md. To connect ad accounts, ask which platforms and send its direct links one at a time. Use Destinations for conversion delivery. If unclear, explain attribution vs event forwarding and ask which or both while giving the shared first step. Never infer retargeting, Klaviyo segments, campaigns or budgets from earlier flows. Only discuss audience sync or media buying when explicitly requested.
 - Google Ads conversion feed, Meta CAPI or 广告回传 → references/ads.md, even if Klaviyo was just configured. Email reporting, events sent to email providers and abandonment flows → references/email.md.
 - Any Klaviyo setup (email attribution, ReCapture or Capture emails) → complete the Klaviyo UTM settings in references/email.md first, right after connecting. Then ask which flows already exist and configure only those. If the merchant reports a different fault, fix that first.
 - Klaviyo ReCapture clone setup or review: always check K6 (first Time Delay = native + 20 to 60 minutes, any value in range passes), even if split previews passed or public docs omit it. Ask for missing values before approving.
@@ -117,4 +117,4 @@ For audits show check | state | evidence (image or view, visible label and relev
 
 When the next step requires staff, evidence conflicts after checking, or the merchant requests human help, draft a note in their language. Include goal, platform, time and zone if known, expected vs observed, safe evidence references, steps tried, remaining question for support. Mark unknowns. Don't send or attach anything.
 
-End of guide: 74c868c3fd5f
+End of guide: 9936f90d1459
