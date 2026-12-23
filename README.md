@@ -49,23 +49,23 @@ Know what you want to set up? Pick it here. New stores should start with **Insta
 
 ## Let the AI click for you · 让 AI 帮你操作
 
-Install the browser extension, and the assistant can do the steps in the Chrome where you are already signed in. It asks before saving live settings, connecting accounts or going live. You enter passwords yourself.
+For Attribuly and your store admin, install the browser extension. The assistant can then do the steps in the Chrome where you are already signed in. For Klaviyo, use its official connection below. It asks before saving live settings, connecting accounts or going live. You enter passwords yourself.
 
-装好浏览器插件后，助手可以在你已登录的 Chrome 里直接操作。保存线上设置、授权账户、上线前都会先问你。密码由你自己输入。
+操作 Attribuly 和店铺后台，请装浏览器插件，助手可以在你已登录的 Chrome 里直接操作。操作 Klaviyo 请用下面的官方 MCP。保存线上设置、授权账户、上线前都会先问你。密码由你自己输入。
 
 | You use · 你在用 | Do this · 这样做 |
 | --- | --- |
 | ChatGPT web · 网页版 | Install the [ChatGPT extension](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg), then type `@Chrome` in a chat · 安装插件，在对话里输入 `@Chrome` |
 | ChatGPT or Codex desktop · 桌面版 | Settings → Computer Use → Chrome → Install, then type `@Chrome` · 按此路径安装插件，再输入 `@Chrome` |
-| Claude web or desktop · 网页版或桌面版 | Install [Claude in Chrome](https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome) (paid plans), open Klaviyo or Attribuly, click the Claude icon and paste the prompt there · 安装插件（需付费套餐），打开 Klaviyo 或 Attribuly，点 Claude 图标，把提示词粘贴进去 |
+| Claude web or desktop · 网页版或桌面版 | Install [Claude in Chrome](https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome) (paid plans), open Attribuly, click the Claude icon and paste the prompt there · 安装插件（需付费套餐），打开 Attribuly，点 Claude 图标，把提示词粘贴进去 |
 | Claude Code | Install Claude in Chrome, then run `claude --chrome` · 安装插件，再运行 `claude --chrome` |
 | Phone, or can't install · 手机或无法安装插件 | ChatGPT paid plans can use a cloud browser, where you sign in again. Otherwise continue with screenshots · ChatGPT 付费版（不含 Go）可用云端浏览器，需重新登录。其他情况请用截图 |
 
 **Claude's computer use cannot click inside browsers**, so use the extension. **Claude 的 computer use 不能点击浏览器**，请用插件。
 
-**Copying Klaviyo flows?** Klaviyo's official connection lets the AI copy a flow into a draft for you to check. In Codex run the two commands below, sign in to Klaviyo, start a new chat and ask it to follow [operate.md](operate.md). For Claude and ChatGPT see the same guide.
+**Working in Klaviyo?** The assistant uses only Klaviyo's official connection (MCP), not the browser. It can copy a flow into a draft for you to check. If the connection fails, it stops and tells you. In Codex run the two commands below, sign in to Klaviyo, start a new chat and ask it to follow [operate.md](operate.md). For Claude and ChatGPT see the same guide.
 
-**要克隆 Klaviyo flow？** 接上 Klaviyo 官方 MCP 后，AI 可以直接复制出一份草稿给你检查。在 Codex 里运行下面两行，登录 Klaviyo，新开对话，让它按 [operate.md](operate.md) 操作。Claude 和 ChatGPT 的接法也在里面。
+**要操作 Klaviyo？** 助手只用 Klaviyo 官方 MCP，不用浏览器。接上后可以直接复制 flow，建成草稿给你检查。连接失败时会停下来告诉你。在 Codex 里运行下面两行，登录 Klaviyo，新开对话，让它按 [operate.md](operate.md) 操作。Claude 和 ChatGPT 的接法也在里面。
 
 ```sh
 codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp
