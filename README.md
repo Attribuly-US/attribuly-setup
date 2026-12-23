@@ -63,9 +63,16 @@ For Attribuly and your store admin, install the browser extension. The assistant
 
 **Claude's computer use cannot click inside browsers**, so use the extension. **Claude 的 computer use 不能点击浏览器**，请用插件。
 
-**Working in Klaviyo?** The assistant uses only Klaviyo's official connection (MCP), not the browser. It can copy a flow into a draft for you to check. If the connection fails, it stops and tells you. In Codex run the two commands below, sign in to Klaviyo, start a new chat and ask it to follow [operate.md](operate.md). For Claude and ChatGPT see the same guide.
+**Working in Klaviyo?** The assistant uses only Klaviyo's official connection (MCP), not the browser. Tell it which app you use and it gives you the right link. You sign in and approve once, then start a new chat. It can then copy a flow into a draft for you to check. If the connection fails, it stops and tells you.
 
-**要操作 Klaviyo？** 助手只用 Klaviyo 官方 MCP，不用浏览器。接上后可以直接复制 flow，建成草稿给你检查。连接失败时会停下来告诉你。在 Codex 里运行下面两行，登录 Klaviyo，新开对话，让它按 [operate.md](operate.md) 操作。Claude 和 ChatGPT 的接法也在里面。
+**要操作 Klaviyo？** 助手只用 Klaviyo 官方 MCP，不用浏览器。告诉它你用的是哪个 AI，它会给你对应的链接。登录授权一次，再新开对话，它就可以复制 flow，建成草稿给你检查。连接失败时会停下来告诉你。
+
+| You use · 你在用 | Connect Klaviyo · 连接 Klaviyo |
+| --- | --- |
+| ChatGPT | [Open the Klaviyo app · 打开 Klaviyo App](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). It may only read data. To copy flows see the [guide](operate.md) · 可能只能查看数据，要复制 flow 请看[说明](operate.md) |
+| Claude | [Open Connectors · 打开连接器设置](https://claude.ai/settings/connectors) → Browse Connectors → Klaviyo |
+| Codex | Run the two commands below, or ask Codex to run them · 运行下面两行，或让 Codex 帮你运行 |
+| Claude Code | See the [guide](operate.md) · 见[说明](operate.md) |
 
 ```sh
 codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp

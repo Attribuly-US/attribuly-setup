@@ -32,7 +32,7 @@ The extension can depend on plan, region and workspace. OpenAI's pages do not sa
 ### Codex
 
 - **Desktop:** Codex is now inside the ChatGPT desktop app. Choose **Codex** in the app menu, then use the desktop steps above and **@Chrome**.
-- **Command line or code editor extension:** no built-in browser. Use the desktop app for these steps.
+- **Command line or code editor extension:** no built-in browser. Use the desktop app for browser steps. Klaviyo does not need a browser tool (section 4).
 
 ### Claude
 
@@ -100,16 +100,27 @@ Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. **Do every Kl
 
 ### Connect it
 
-The customer signs in and approves. They need the Owner, Admin or Manager role, or a custom role with Integrations permissions. No API key is needed, so never ask for one.
+1. **Ask which app they use**, unless they already said or you can tell: "Which one are you using: ChatGPT, Codex, Claude or Claude Code?"
+2. **Send only that row**, with its link or command. Do not list the others.
+3. **Before they sign in**, ask them to switch to the right store in Klaviyo in the same browser. They sign in, choose the account and approve. That part is always theirs.
+4. **Start a new chat.** Give them this to paste, in their language: "Read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md. Use Klaviyo to tell me the connected account name and whether you have a tool to create flows. Change nothing." Continue once they confirm the account.
 
-| Customer uses | What to do |
+| Customer uses | Send this |
 | --- | --- |
-| **Codex** | Run `codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp`, then `codex mcp login klaviyo`. Start a new chat and check with `/mcp`. These run in the computer's terminal. If the customer does not use one, they can connect Klaviyo in ChatGPT or Claude instead |
-| **Claude Code** | Run `claude mcp add --transport http klaviyo https://mcp.klaviyo.com/mcp`, start Claude Code, type `/mcp`, choose klaviyo and sign in |
-| **Claude web or desktop** | Settings → Connectors → Browse Connectors → **Klaviyo** → connect. In the Chrome side panel, check whether the Klaviyo tools appear. If not, use Claude web or desktop |
-| **ChatGPT** | Add the [Klaviyo app](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). If it has no tool to create flows, say so. Offer Codex or Claude with the connection above, or guide the customer to copy the flow themselves |
+| **ChatGPT** | Open the [Klaviyo app](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4), connect and sign in. Enough for reading data. It may not be able to create flows. If they want to copy a flow, say so before they connect. No create tool: "ChatGPT, full connection" below, or Codex or Claude |
+| **Codex** | `codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp`, then `codex mcp login klaviyo`. If you can run commands, run them once the customer asks to connect and has switched store. That request is the yes. The sign-in page opens, or you get a link to pass on |
+| **Claude web or desktop** | Open [Settings → Connectors](https://claude.ai/settings/connectors) → **Browse Connectors** → search **Klaviyo** → connect → **Approve** → **Allow**. In the Chrome side panel, check whether the Klaviyo tools appear. If not, use Claude web or desktop |
+| **Claude Code** | `claude mcp add --transport http klaviyo https://mcp.klaviyo.com/mcp`, start Claude Code, type `/mcp`, choose klaviyo and sign in |
 
-Several Klaviyo accounts: one connection per account, named after the store, for example `https://mcp.klaviyo.com/mcp?company=store-name`. Tell the customer to keep write actions on ask-every-time, because this connection can also delete flows and send campaigns.
+**ChatGPT, full connection.** Klaviyo's guide describes adding its server yourself. We have not tested copying a flow this way. Open [Settings → Apps](https://chatgpt.com/#settings/Connectors) → **Advanced settings** → turn on **Developer mode** → **Create app** → Name: Klaviyo, MCP Server URL: `https://mcp.klaviyo.com/mcp`, Authentication: **OAuth** → tick **I understand and want to continue** → **Create** → approve. In a new chat choose it under **+ → More**. If the Klaviyo app is also connected, turn that one off so only one is used. Explain first that Developer mode lets ChatGPT use tools that change data, and let the customer decide. No such option: a plan or an admin may block it, so offer Codex or Claude.
+
+They need the Owner, Admin or Manager role, or a custom role with Integrations permissions. No API key is needed, so never ask for one. Tell the customer to keep write actions on ask-every-time, because this connection can also delete flows and send campaigns.
+
+**If it does not work**
+- **Wrong account name:** stop, change nothing. Switch store in Klaviyo, disconnect and connect again. In Codex: `codex mcp logout klaviyo`, then `codex mcp login klaviyo`. Then quit the app fully and start a new chat, because an old chat can stay on the old account.
+- **Sign-in refused:** the first time, a Klaviyo Admin may have to approve the Klaviyo MCP server in **Integrations**.
+- **Worked before, stopped after 17 December 2026:** Klaviyo disconnected all connections made before then. Reconnect in the same place and sign in again. If there is no reconnect button, disconnect first.
+- **Several stores at the same time:** one connection per store, for example `https://mcp.klaviyo.com/mcp?company=store-name`. The name is only a label. The account chosen at sign-in decides.
 
 ### Copy one flow
 
