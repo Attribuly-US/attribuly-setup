@@ -1,6 +1,6 @@
-# Attribuly: let your AI do the steps in your browser
+# Attribuly: let your AI do the steps for you
 
-Guide version: 2026-12-23. Checked against official OpenAI and Anthropic pages that day. Menus change, so follow the customer's screen if it differs.
+Guide version: 2026-12-23. Checked against official OpenAI, Anthropic and Klaviyo pages that day. Menus change, so follow the customer's screen if it differs.
 
 If the last line you can read is not `End of guide: 2026-12-23`, this file was cut off: say so.
 
@@ -9,7 +9,8 @@ This file is for the AI assistant. Reply in the customer's language and keep but
 ## 1. First, find out what you can do
 
 - **You have a tool that controls a browser** → offer to do the steps, then follow section 3.
-- **You do not** → say so plainly. Offer two choices: turn it on (section 2), or continue with screenshots and click-by-click help. Never claim to have clicked, seen or changed anything without the tool.
+- **You have Klaviyo tools** (Klaviyo MCP), or the customer wants to copy a Klaviyo flow → section 4.
+- **You have neither** → say so plainly. Offer two choices: turn it on (section 2), or continue with screenshots and click-by-click help. Never claim to have clicked, seen or changed anything without the tool.
 
 To choose a route, ask at most one question: which app are they in now (ChatGPT, Codex, Claude or Claude Code; web page, desktop app, Chrome side panel, command line or phone)? Then give only that route, one step at a time.
 
@@ -85,8 +86,57 @@ Computer use lets the AI control apps on the whole computer. It is rarely needed
 
 **Tell the customer once before starting:** the AI sees what is on the page, and that can enter the chat. Close unrelated tabs. Allow only the sites needed, not all sites. Stay at the computer, and stop it at any time.
 
+## 4. Copy a Klaviyo flow through the Klaviyo connection
+
+Klaviyo has an official MCP server, `https://mcp.klaviyo.com/mcp`. With it you can copy a flow without clicking through the browser. Prefer it for this job. Use the browser for what it does not cover. There is no one-click clone tool: you read the original flow and create a new draft from it.
+
+### Connect it
+
+The customer signs in and approves. They need the Owner, Admin or Manager role, or a custom role with Integrations permissions. No API key is needed, so never ask for one.
+
+| Customer uses | What to do |
+| --- | --- |
+| **Codex** | Run `codex mcp add klaviyo --url https://mcp.klaviyo.com/mcp`, then `codex mcp login klaviyo`. Start a new chat and check with `/mcp`. These run in the computer's terminal. If the customer does not use one, offer the browser route |
+| **Claude Code** | Run `claude mcp add --transport http klaviyo https://mcp.klaviyo.com/mcp`, start Claude Code, type `/mcp`, choose klaviyo and sign in |
+| **Claude web or desktop** | Settings → Connectors → Browse Connectors → **Klaviyo** → connect |
+| **ChatGPT** | Add the [Klaviyo app](https://chatgpt.com/apps/klaviyo/asdk_app_694421e60cc88191a1e5bb4aa79950e4). If it has no tool to create flows, say so and use the browser route |
+
+Several Klaviyo accounts: one connection per account, named after the store, for example `https://mcp.klaviyo.com/mcp?company=store-name`. Tell the customer to keep write actions on ask-every-time, because this connection can also delete flows and send campaigns.
+
+### Copy one flow
+
+K5, K6 and U2 are rules in the setup guide: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md
+
+1. **Account.** Read the account details and tell the customer the account name. Wait for them to confirm it.
+2. **UTM first (U2).** Ask whether the account-wide UTM settings are done. If not, set them in the browser before copying. We found no tool for this in the connection.
+3. **Metric.** Find the matching metric, for example Added to Cart - Attribuly SS. Not there: stop and check event delivery first.
+4. **Choose.** List the flows and ask which one to copy. Copy only flows that exist, one at a time. If a flow already uses the SS metric, review that one instead of making a second.
+5. **Read.** Get the original flow with its full definition: trigger, trigger filters, profile filters, first Time Delay, every message and split.
+   - A/B test, webhook, code step or trigger filter: tell the customer before planning. They may not copy, and a filter may use a field the SS event does not have. Offer to copy the flow on screen instead.
+   - Look in this account for a flow that already has the K5 Split with Flow ID. **Do not guess that field name**, because Klaviyo's public pages do not show it. No example found: the Split must be added on screen later.
+6. **Plan.** Show a table of original and copy, then ask for a yes:
+   - trigger: the SS metric
+   - first Time Delay: original plus 20 to 60 minutes. Suggest 30. No delay at the start: ask, then add one
+   - Split right after it: Received Email, zero times, in the last 1 days, where Flow ID equals the original flow. Match → the emails. No match → end. If it must be added on screen, write "not included yet, cannot go live" in the table
+   - every email and SMS: UTM tracking on (`add_tracking_params` true, keep utm_source=klaviyo and dm_pid if custom parameters are used), Smart Sending off (`smart_sending_enabled` false)
+   - buyers excluded: keep the original's Placed Order filter. If it has none, point it out
+   - name: the original name plus "- Attribuly SS"
+   - everything else unchanged
+7. **Templates.** Clone each email template and use the new template ID in the copy, so later edits do not affect the original.
+8. **Create** the new flow with every message in draft. Give each action a `temporary_id`, update the links between actions, and remove the old IDs.
+9. **Read it back** and compare every row of the table. Report any difference. If the call fails or times out, list the flows before trying again, and reuse the templates already cloned.
+
+### Finish on screen
+
+- Open the draft in Klaviyo. Add the Split if it is missing, then check it and the look of each email.
+- Preview with a recent SS event. Product name, picture, price and link must appear, because the SS event may name its fields differently.
+- Preview one shopper who got the original email and one who did not.
+- Show the results from section 3 and ask before going Live. After a clear yes, set it Live yourself or let the customer do it.
+
+**Keep the original flow on.** The copy only reaches shoppers Klaviyo did not cover, and its Split checks the original flow. If asked to delete the original, explain this and do not do it. The rules in section 3 apply here too. If the copy went wrong, leave it in draft and tell the customer which one to remove.
+
 ## Official pages
 
-[ChatGPT extension](https://learn.chatgpt.com/docs/chrome-extension) · [ChatGPT built-in browser](https://help.openai.com/en/articles/20001277) · [ChatGPT cloud browser](https://help.openai.com/en/articles/20001280) · [ChatGPT computer use](https://learn.chatgpt.com/docs/computer-use) · [Claude in Chrome](https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome) · [Claude computer use](https://support.claude.com/en/articles/14128542) · [Claude Code with Chrome](https://code.claude.com/docs/en/chrome)
+[ChatGPT extension](https://learn.chatgpt.com/docs/chrome-extension) · [ChatGPT built-in browser](https://help.openai.com/en/articles/20001277) · [ChatGPT cloud browser](https://help.openai.com/en/articles/20001280) · [ChatGPT computer use](https://learn.chatgpt.com/docs/computer-use) · [Claude in Chrome](https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome) · [Claude computer use](https://support.claude.com/en/articles/14128542) · [Connect Klaviyo MCP](https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server) · [Klaviyo MCP tools](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server_available_tools) · [Klaviyo Flows API](https://developers.klaviyo.com/en/reference/flows_api_overview) · [Claude Code with Chrome](https://code.claude.com/docs/en/chrome)
 
 End of guide: 2026-12-23

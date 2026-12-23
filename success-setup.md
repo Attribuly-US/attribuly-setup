@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: setup reference
 
-Guide version: da0dea94d56e
+Guide version: e068dd9aa5ec
 
 Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md , which holds the rules for answering. Read that first.
 
-If the last line you can read is not `End of guide: da0dea94d56e`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: e068dd9aa5ec`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/setup/start.md
 
@@ -147,7 +147,7 @@ Use the words on the Klaviyo screen, in screen order (Person has … · zero tim
 2. **UTM first (U2).** Complete the Klaviyo UTM settings above before events, flows or Capture emails. Emails sent earlier cannot be tracked afterwards. If the customer says it is done, confirm the switch, utm_source and dm_pid once, then move on.
 3. Connections → Destination → Add destination → Klaviyo. Select the needed server-side events → Next → choose the linked account. Saving can start event delivery. Verify the saved destination and selected events.
 4. After an eligible action, check Klaviyo → Analytics → Metrics for the corresponding metric ending in “Attribuly SS”, e.g. Added to Cart - Attribuly SS. Match its activity to the test time. Metrics may first appear after an event. If missing, check account, selected event, embed and test identity before editing flows.
-5. **Ask which flows already exist.** Not every merchant has every flow. Ask which of these are live in Klaviyo → Flows: browse abandonment, abandoned cart, abandoned checkout. Work only on the ones they have, one at a time, and skip the rest without marking them as missing. If they have none, say there is nothing to clone and build one only if they ask. For each existing flow: clone it into draft, change the trigger to the matching SS metric, then do steps 6 to 9.
+5. **Ask which flows already exist.** Not every merchant has every flow. Ask which of these are live in Klaviyo → Flows: browse abandonment, abandoned cart, abandoned checkout. Work only on the ones they have, one at a time, and skip the rest without marking them as missing. If they have none, say there is nothing to clone and build one only if they ask. For each existing flow: clone it into draft (AI can do it: operate.md section 4), change the trigger to the matching SS metric, then do steps 6 to 9.
 
 6. **K6 — first Time Delay.** Leave the native flow unchanged. The clone's first Time Delay, directly below its trigger, should be the native delay **plus 20 to 60 minutes**. Anything in that range is correct: native 1 hour → clone 1 h 20 min to 2 hours. Leave a value already in range. Less than 20 minutes extra, or equal to the native delay, must be fixed before launch, because Klaviyo may not have registered the original email yet. More than 60 extra is not a duplicate risk, the email just goes out later. Do not change later waits or add the extra time twice. If either value is unknown, ask for the trigger and first delay. For Omnisend, Cartsee and Mamba the official guide says at least 20 extra minutes.
 
@@ -303,4 +303,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: da0dea94d56e
+End of guide: e068dd9aa5ec
