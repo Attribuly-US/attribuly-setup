@@ -1,10 +1,10 @@
 # Attribuly Setup Guide: ads and email
 
-Guide version: 9936f90d1459
+Guide version: c8a5a1f6a21b
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md?v=9936f90d1459 , which holds the rules. Read that first.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md?v=c8a5a1f6a21b , which holds the rules. Read that first.
 
-If the last line you can read is not `End of guide: 9936f90d1459`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: c8a5a1f6a21b`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/ads.md
 
@@ -129,9 +129,9 @@ Use the words on the Klaviyo screen, in screen order (Person has … · zero tim
 
 1. Connections → Sources → Browse All Sources → Omnisend → Connect now → Connect Omnisend Account. Review access, choose the correct brand and confirm connection.
 2. Connections → Destinations → Add destination → Omnisend. Choose the account and events → Save Configuration. Complete the checklist including the published theme embed. Go Live starts forwarding events and can trigger existing workflows. After approval, verify Active and Completed.
-3. Check the destination data report and Omnisend → Audience → Contacts → test contact → Contact activity. Expand the matching event, e.g. Added to Cart - Attribuly SS, and compare time and product. If absent, check brand, status, identification, embed and selected event. A segment sync is separate from event sync.
-4. If building an automation, choose the matching custom event in a draft workflow. Check any native abandonment workflow for overlap and preview with test data before enabling. Event receipt alone does not verify email delivery.
+3. Check the destination data report and Omnisend → Audience → Contacts → test contact → Contact activity. Expand the matching event, e.g. Added to Cart - Attribuly SS, and compare time and product. Add-to-cart and view events can take a few hours. If still absent, check brand, status, identification, embed and selected event. A segment sync is separate from event sync.
+4. For cart, checkout or browse reminders, keep the original automation and make a copy: change its trigger to the matching SS event, wait at least 20 minutes longer than the original (we use 30, in the wait before the automation starts; a **Delay** right after the trigger also follows Attribuly's document), and turn on **Skip contacts who are currently in or have recently completed other automations** with the original selected. There is no Split to add. Cart button and product fields must be changed to the Attribuly event's fields. AI can do this through Omnisend's own connection: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/omnisend.md?v=d55a4b6d . Preview with event data and test for duplicates before enabling. Event receipt alone does not verify email delivery.
 
 [Omnisend integration and troubleshooting](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend) · [Attribuly Omnisend guide](https://attribuly.com/resources/help/articles/12340792-getting-started-with-omnisend/)
 
-End of guide: 9936f90d1459
+End of guide: c8a5a1f6a21b

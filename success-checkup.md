@@ -1,10 +1,10 @@
 # Attribuly Customer Success Assistant: health check
 
-Guide version: 3efdad714555
+Guide version: 4c84d468f144
 
-This file is enough on its own to run a health check. Reply in the customer's language and keep button names as shown on screen. For other questions read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=3efdad714555 .
+This file is enough on its own to run a health check. Reply in the customer's language and keep button names as shown on screen. For other questions read https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success.md?v=4c84d468f144 .
 
-If the last line you can read is not `End of guide: 3efdad714555`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: 4c84d468f144`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/checkup.md
 
@@ -87,13 +87,13 @@ Send one message. Keep it to one screen.
 
 ## After the report
 Fix one problem at a time, then recheck only that row. Ask before every save, connection or live change. For the steps open the matching guide:
-- missing ad parameters, reconnecting an ad account, Destinations: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=3efdad714555
-- Recapture, Klaviyo, Omnisend, Capture: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=3efdad714555
-- why a number looks wrong: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=3efdad714555
-- turning on browser control, and its rules: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md?v=4f39e4e3
+- missing ad parameters, reconnecting an ad account, Destinations: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup.md?v=4c84d468f144
+- Recapture, Klaviyo, Omnisend, Capture: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-setup-email.md?v=4c84d468f144
+- why a number looks wrong: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/success-diagnose.md?v=4c84d468f144
+- turning on browser control, and its rules: https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/operate.md?v=d55a4b6d
 
 If you cannot open one, ask the customer to paste that link in the chat. Do not guess the steps.
 
 Hand over to live chat in the Attribuly app when setup is fine and the numbers are still wrong: totals differ with time zone and exclusions matched, amounts are exactly doubled, whole days are missing, or a page keeps failing. Write a note they can paste with the store, period, model, what was expected, what was seen and what was checked.
 
-End of guide: 3efdad714555
+End of guide: 4c84d468f144

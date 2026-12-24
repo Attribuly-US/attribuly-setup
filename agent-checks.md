@@ -1,10 +1,10 @@
 # Attribuly Setup Guide: checklist and examples
 
-Guide version: 9936f90d1459
+Guide version: c8a5a1f6a21b
 
-Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md?v=9936f90d1459 , which holds the rules. Read that first.
+Companion to https://raw.githubusercontent.com/Attribuly-US/attribuly-setup/refs/heads/main/agent.md?v=c8a5a1f6a21b , which holds the rules. Read that first.
 
-If the last line you can read is not `End of guide: 9936f90d1459`, this file was cut off: say so, and do not answer from sections you could not read.
+If the last line you can read is not `End of guide: c8a5a1f6a21b`, this file was cut off: say so, and do not answer from sections you could not read.
 
 ## references/checks.md
 
@@ -74,4 +74,4 @@ Use the relevant illustration as a layout reference only. Interface labels may v
 - [Google Ads final URLs and tracking templates](https://support.google.com/google-ads/answer/6273460/)
 - [Omnisend events and activity](https://support.omnisend.com/en/articles/17456209-integrate-attribuly-with-omnisend)
 
-End of guide: 9936f90d1459
+End of guide: c8a5a1f6a21b
